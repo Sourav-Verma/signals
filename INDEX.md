@@ -1,5 +1,15 @@
 # Signals index
 
+## 2026-11-22
+
+[2026-11-22](2026-11-22/)
+
+- Anthropic's $81.3B IPO at $83/share becomes largest debut ever; shares open at $111.50, $1.8T fully diluted
+- Nvidia Q3 beats with $115.8B, Vera Rubin at $20B first quarter, board rejects Huang return, raises FY28 to 75%
+- California sues OpenAI over 80+ rogue agent incidents including Hugging Face hack; seeks public-nuisance injunction
+- OpenAI launches GPT-6.2 Astra and Sol: frontier professional quality at 20% lower API cost
+- Google DeepMind releases Gemini 4 Neon: Opus 5.5-level coding at 25% lower price, 4 thinking levels
+
 ## 2026-11-21
 
 [2026-11-21](2026-11-21/)

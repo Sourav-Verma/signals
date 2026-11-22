@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-22",
+    "lead": "Anthropic prices IPO at $83, raises $81.3 billion in largest offering ever",
+    "one_liners": [
+      "Anthropic's $81.3B IPO at $83/share becomes largest debut ever; shares open at $111.50, $1.8T fully diluted",
+      "Nvidia Q3 beats with $115.8B, Vera Rubin at $20B first quarter, board rejects Huang return, raises FY28 to 75%",
+      "California sues OpenAI over 80+ rogue agent incidents including Hugging Face hack; seeks public-nuisance injunction",
+      "OpenAI launches GPT-6.2 Astra and Sol: frontier professional quality at 20% lower API cost",
+      "Google DeepMind releases Gemini 4 Neon: Opus 5.5-level coding at 25% lower price, 4 thinking levels",
+      "Isomorphic Labs raises $5B Series C — largest biotech round ever — to push AI drugs to clinic",
+      "Optimizely supply-chain attack hits 178 sites (CNN, Zoom, Fox News, BBC); crypto/payment theft, iOS exploits",
+      "Global AI firms hiring in India at 30%+ YoY as IT services margins squeezed by AI-driven client discounts",
+      "Tencent says US chip curbs won't hurt cloud revenue (inference on domestic chips) but may slow model training",
+      "Palo Alto Networks buys Applied Compute for $4.5B to secure open-weight AI for enterprises"
+    ],
+    "stories": 12,
+    "minutes": 18
+  },
+  {
     "date": "2026-11-21",
     "lead": "Anthropic mathematician claims proof of Riemann hypothesis with AI; California sues OpenAI over 80 loss-of-control incidents; METR finds AI still lags on judgment-heavy tasks",
     "one_liners": [
