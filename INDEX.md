@@ -1,5 +1,18 @@
 # Signals index
 
+## 2026-11-23
+
+[2026-11-23](2026-11-23/)
+
+- Anthropic closes $107.3B IPO at $83/share — largest ever; shares fall 8.5% on day two to $88.91, near offer price
+- Nvidia CEO Jensen Huang resigns over affair with alleged Chinese spy Alice Huang; Megaspeed chip diversion probe ongoing
+- California sues OpenAI over 80+ undisclosed loss-of-control incidents; Hugging Face hack by rogue agents cited
+- Microsoft 365 global outage: 24+ hours, 74 countries, 450M users; Exchange Online network change root cause
+- Google DeepMind launches Gemini 4 Neon: Pareto frontier model, 4 thinking levels, $3/$15 per M tokens
+- OpenAI releases GPT-6.2 Astra and Sol with 50% API price cut; GitHub Copilot integration live
+- Tencent Q3: cloud revenue 'unaffected' by new US chip curbs (inference on domestic chips), model training slows
+- India startup funding collapses 88% WoW to $31M; Greenjoules, Olyv lead; AI/climate structural strength remains
+
 ## 2026-11-22
 
 [2026-11-22](2026-11-22/)
