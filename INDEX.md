@@ -1,5 +1,15 @@
 # Signals index
 
+## 2026-11-24
+
+[2026-11-24](2026-11-24/)
+
+- Nvidia board reinstates Huang as CEO after Trump pressure; shares surge 31% adding $952B — largest single-day value creation ever
+- Amazon acquires Decart for $7.5B to accelerate Trainium chip ambitions against Nvidia
+- Anthropic launches Enterprise Frontier Safeguards with zero data retention for Fable/Mythos models
+- Signal blocks AI agent screenshots on iOS/Android, calls OS-level AI an existential privacy threat
+- Meta reconsiders 2030 net-zero goal as AI data center emissions jump 40% YoY
+
 ## 2026-11-23
 
 [2026-11-23](2026-11-23/)
