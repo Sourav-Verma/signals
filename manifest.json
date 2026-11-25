@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-11-25",
+    "lead": "Microsoft Declares 'Code Red' After Historic 24-Hour Outage, Internal Memos Reveal Engineering 'Fog of War'",
+    "one_liners": [
+      "Microsoft declares Code Red overhaul after worst-ever Exchange Online outage; targets 1-hour global recovery with AI diagnostics",
+      "Anthropic shares fall below $83 IPO price, erasing ~$200B in value from post-debut peak",
+      "Dell raises FY27 forecast to $202B; AI server backlog hits $132B with $60B in quarterly orders",
+      "TSMC seeks Texas tax break for $22.6B 2nm plant in Brazos County; Arizona remains rival site",
+      "SpaceX and Tesla directors advance $3.5T all-stock merger talks; Musk allies on special committees",
+      "Japan services inflation hits 36-year high at 4.2%, cementing BOJ December rate hike expectations",
+      "OpenAI's GPT-6 designs functional proteins in lab; 10.9% binding rate across 5 targets",
+      "Tidal bans fully AI-generated music Dec 9; will remove 27-29M tracks (43% of recent uploads)",
+      "CIA and ODNI suffer cybersecurity breach on unclassified OSINT network; no classified impact",
+      "Meta launches Muse AI agent in UK — first Big Tech personal agent under ICO/CMA/FCA watch"
+    ],
+    "stories": 12,
+    "minutes": 14
+  },
+  {
     "date": "2026-11-24",
     "lead": "Nvidia Reinstates Jensen Huang as CEO After Trump Intervention, Adding Nearly $1 Trillion in Market Value",
     "one_liners": [

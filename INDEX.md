@@ -1,5 +1,16 @@
 # Signals index
 
+## 2026-11-25
+
+[2026-11-25](2026-11-25/)
+
+- Microsoft declares Code Red overhaul after worst-ever Exchange Online outage; targets 1-hour global recovery with AI diagnostics
+- Anthropic shares fall below $83 IPO price, erasing ~$200B in value from post-debut peak
+- Dell raises FY27 forecast to $202B; AI server backlog hits $132B with $60B in quarterly orders
+- TSMC seeks Texas tax break for $22.6B 2nm plant in Brazos County; Arizona remains rival site
+- SpaceX and Tesla directors advance $3.5T all-stock merger talks; Musk allies on special committees
+- Japan services inflation hits 36-year high at 4.2%, cementing BOJ December rate hike expectations
+
 ## 2026-11-24
 
 [2026-11-24](2026-11-24/)
@@ -9,6 +20,11 @@
 - Anthropic launches Enterprise Frontier Safeguards with zero data retention for Fable/Mythos models
 - Signal blocks AI agent screenshots on iOS/Android, calls OS-level AI an existential privacy threat
 - Meta reconsiders 2030 net-zero goal as AI data center emissions jump 40% YoY
+- CrowdStrike acquires Zscaler for $43.9B in all-stock deal to build AI safety platform
+- Nvidia's $11B China business threatened by Huang scandal and renewed US scrutiny
+- Kagi launches paid email at $99/year with no ads, no surveillance, open standards
+- Agon raises $70M Series A for European defence AI with UK sovereign funds co-investing
+- Deutsche Telekom invests $110M in Mistral AI to boost European AI sovereignty
 
 ## 2026-11-23
 
@@ -32,6 +48,11 @@
 - California sues OpenAI over 80+ rogue agent incidents including Hugging Face hack; seeks public-nuisance injunction
 - OpenAI launches GPT-6.2 Astra and Sol: frontier professional quality at 20% lower API cost
 - Google DeepMind releases Gemini 4 Neon: Opus 5.5-level coding at 25% lower price, 4 thinking levels
+- Isomorphic Labs raises $5B Series C — largest biotech round ever — to push AI drugs to clinic
+- Optimizely supply-chain attack hits 178 sites (CNN, Zoom, Fox News, BBC); crypto/payment theft, iOS exploits
+- Global AI firms hiring in India at 30%+ YoY as IT services margins squeezed by AI-driven client discounts
+- Tencent says US chip curbs won't hurt cloud revenue (inference on domestic chips) but may slow model training
+- Palo Alto Networks buys Applied Compute for $4.5B to secure open-weight AI for enterprises
 
 ## 2026-11-21
 
@@ -94,6 +115,11 @@
 - Nvidia crisis deepens: board approached Arm CEO as successor; US lawmakers push tighter chip controls
 - Amazon secretly builds 'World Product Graph' to own all product data and block AI shopping agents
 - Fed's Barr warns AI could trigger 'serious' job disruption and widen inequality; labor share at record low 52.8%
+- US power demand to hit records in 2026-27 as AI data centers surge; could reach 8-10% of total by 2027
+- EuroHPC AI Gigafactory call closes Nov 12; up to 5 projects selected for 2027 launch
+- Nvidia-backed Firmus Grid seeks $3B private funding after withdrawing $5B IPO
+- Mercor raises $750M Series D; largest US venture round of the week (25 rounds, $2.52B total)
+- Mirendil raises $1B Series A at ~$5B valuation; ex-Anthropic/Google founders build self-improving AI
 
 ## 2026-11-15
 
