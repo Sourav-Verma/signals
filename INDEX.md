@@ -1,5 +1,15 @@
 # Signals index
 
+## 2026-11-26
+
+[2026-11-26](2026-11-26/)
+
+- AI stocks hammered for second day: Anthropic falls below $83 IPO price, Nvidia gives up reinstatement rally, Nasdaq 100 down 8.2% for month
+- SpaceX wins first FCC approval for 1M orbital AI data center satellites (Starmind constellation); milestones 2033/2040
+- Microsoft declares Code Red after worst Exchange Online outage; 11K messages across 11 Teams chats; targets 1-hour global recovery
+- EU plans €50B sovereign tech equity fund for AI/quantum; direct equity stakes to close 5% vs 52%/40% VC gap
+- Jensen Huang apologizes to Nvidia staff in first all-hands since reinstatement; daily therapy, 360 reviews, rejects Trump narrative
+
 ## 2026-11-25
 
 [2026-11-25](2026-11-25/)
