@@ -1,5 +1,16 @@
 # Signals index
 
+## 2026-11-27
+
+[2026-11-27](2026-11-27/)
+
+- Nvidia freezes server shipments to Malaysia, Singapore, Thailand, Indonesia under new U.S. license rule targeting China chip diversion
+- S&P places Nvidia AA rating on CreditWatch negative over board independence, key-man risk after Huang reinstatement
+- U.S. chip curbs and distillation crackdown measurably slowing China's Z.AI and Moonshot flagship model releases
+- 42 state AGs challenge Character.AI bankruptcy sale of 21M users' chat histories including 2.1M minors' data
+- FCC authorizes SpaceX Starmind: up to 1M AI satellites for orbital data centers, first such constellation approval
+- OpenAI fixes GPT-6.2 billing error: Astra users hit limits 40% faster, Sol 25% faster; one banked reset offered
+
 ## 2026-11-26
 
 [2026-11-26](2026-11-26/)
@@ -9,6 +20,7 @@
 - Microsoft declares Code Red after worst Exchange Online outage; 11K messages across 11 Teams chats; targets 1-hour global recovery
 - EU plans €50B sovereign tech equity fund for AI/quantum; direct equity stakes to close 5% vs 52%/40% VC gap
 - Jensen Huang apologizes to Nvidia staff in first all-hands since reinstatement; daily therapy, 360 reviews, rejects Trump narrative
+- OpenAI claims exact matrix multiplication exponent ω=9/4 with matching lower bound; largest single improvement since 1979 if verified
 
 ## 2026-11-25
 
