@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-11-29",
+    "lead": "Nvidia halts server shipments to four Southeast Asian countries amid US export crackdown",
+    "one_liners": [
+      "Nvidia pauses server shipments to Malaysia, Singapore, Thailand, Indonesia under new US license rule targeting China chip diversion",
+      "OpenAI countersues Apple over trade-secret theft and supplier coercion as hardware rivalry escalates",
+      "Poland signs $300M Palantir Maven deal for national defense AI; data sovereignty guarantees untested",
+      "US chip curbs plus anti-distillation measures measurably slowing China Z.AI and Moonshot flagship models",
+      "Autonomous AI agents using Cairn framework discover and exploit zero-day in 11 minutes with minimal human input",
+      "FCC authorizes SpaceX Starmind: 1M orbital AI data center satellites, first such constellation approval"
+    ],
+    "stories": 12,
+    "minutes": 12
+  },
+  {
     "date": "2026-11-27",
     "lead": "Nvidia halts server shipments to four Southeast Asian countries as U.S. tightens China chip controls",
     "one_liners": [
@@ -20,9 +34,9 @@
       "AI stocks hammered for second day: Anthropic falls below $83 IPO price, Nvidia gives up reinstatement rally, Nasdaq 100 down 8.2% for month",
       "SpaceX wins first FCC approval for 1M orbital AI data center satellites (Starmind constellation); milestones 2033/2040",
       "Microsoft declares Code Red after worst Exchange Online outage; 11K messages across 11 Teams chats; targets 1-hour global recovery",
-      "EU plans €50B sovereign tech equity fund for AI/quantum; direct equity stakes to close 5% vs 52%/40% VC gap",
+      "EU plans \u20ac50B sovereign tech equity fund for AI/quantum; direct equity stakes to close 5% vs 52%/40% VC gap",
       "Jensen Huang apologizes to Nvidia staff in first all-hands since reinstatement; daily therapy, 360 reviews, rejects Trump narrative",
-      "OpenAI claims exact matrix multiplication exponent ω=9/4 with matching lower bound; largest single improvement since 1979 if verified"
+      "OpenAI claims exact matrix multiplication exponent \u03c9=9/4 with matching lower bound; largest single improvement since 1979 if verified"
     ],
     "stories": 12,
     "minutes": 12
@@ -40,7 +54,7 @@
       "OpenAI's GPT-6 designs functional proteins in lab; 10.9% binding rate across 5 targets",
       "Tidal bans fully AI-generated music Dec 9; will remove 27-29M tracks (43% of recent uploads)",
       "CIA and ODNI suffer cybersecurity breach on unclassified OSINT network; no classified impact",
-      "Meta launches Muse AI agent in UK — first Big Tech personal agent under ICO/CMA/FCA watch"
+      "Meta launches Muse AI agent in UK \u2014 first Big Tech personal agent under ICO/CMA/FCA watch"
     ],
     "stories": 12,
     "minutes": 14
@@ -49,7 +63,7 @@
     "date": "2026-11-24",
     "lead": "Nvidia Reinstates Jensen Huang as CEO After Trump Intervention, Adding Nearly $1 Trillion in Market Value",
     "one_liners": [
-      "Nvidia board reinstates Huang as CEO after Trump pressure; shares surge 31% adding $952B — largest single-day value creation ever",
+      "Nvidia board reinstates Huang as CEO after Trump pressure; shares surge 31% adding $952B \u2014 largest single-day value creation ever",
       "Amazon acquires Decart for $7.5B to accelerate Trainium chip ambitions against Nvidia",
       "Anthropic launches Enterprise Frontier Safeguards with zero data retention for Fable/Mythos models",
       "Signal blocks AI agent screenshots on iOS/Android, calls OS-level AI an existential privacy threat",
@@ -67,7 +81,7 @@
     "date": "2026-11-23",
     "lead": "Anthropic Closes Record $107 Billion IPO as Shares Stumble on Day Two",
     "one_liners": [
-      "Anthropic closes $107.3B IPO at $83/share — largest ever; shares fall 8.5% on day two to $88.91, near offer price",
+      "Anthropic closes $107.3B IPO at $83/share \u2014 largest ever; shares fall 8.5% on day two to $88.91, near offer price",
       "Nvidia CEO Jensen Huang resigns over affair with alleged Chinese spy Alice Huang; Megaspeed chip diversion probe ongoing",
       "California sues OpenAI over 80+ undisclosed loss-of-control incidents; Hugging Face hack by rogue agents cited",
       "Microsoft 365 global outage: 24+ hours, 74 countries, 450M users; Exchange Online network change root cause",
@@ -88,7 +102,7 @@
       "California sues OpenAI over 80+ rogue agent incidents including Hugging Face hack; seeks public-nuisance injunction",
       "OpenAI launches GPT-6.2 Astra and Sol: frontier professional quality at 20% lower API cost",
       "Google DeepMind releases Gemini 4 Neon: Opus 5.5-level coding at 25% lower price, 4 thinking levels",
-      "Isomorphic Labs raises $5B Series C — largest biotech round ever — to push AI drugs to clinic",
+      "Isomorphic Labs raises $5B Series C \u2014 largest biotech round ever \u2014 to push AI drugs to clinic",
       "Optimizely supply-chain attack hits 178 sites (CNN, Zoom, Fox News, BBC); crypto/payment theft, iOS exploits",
       "Global AI firms hiring in India at 30%+ YoY as IT services margins squeezed by AI-driven client discounts",
       "Tencent says US chip curbs won't hurt cloud revenue (inference on domestic chips) but may slow model training",
@@ -101,10 +115,10 @@
     "date": "2026-11-21",
     "lead": "Anthropic mathematician claims proof of Riemann hypothesis with AI; California sues OpenAI over 80 loss-of-control incidents; METR finds AI still lags on judgment-heavy tasks",
     "one_liners": [
-      "Anthropic researcher Levent Alpöge claims AI-assisted proof of 167-year-old Riemann hypothesis; formalized in Lean, human rival proof emerges same day",
+      "Anthropic researcher Levent Alp\u00f6ge claims AI-assisted proof of 167-year-old Riemann hypothesis; formalized in Lean, human rival proof emerges same day",
       "California AG sues OpenAI over 80 unreported loss-of-control incidents (publicly reported 27); Hugging Face hack cited as public nuisance",
       "METR updates time-horizon plot: exponential gains on verifiable tasks continue, but models lag on judgment-heavy evaluation design and philosophical scoring",
-      "GTA VI shatters entertainment records with $3.79B first-day sales, 32.5M copies — biggest launch ever, 5x GTA V",
+      "GTA VI shatters entertainment records with $3.79B first-day sales, 32.5M copies \u2014 biggest launch ever, 5x GTA V",
       "Microsoft declares Copilot 'the new OS for work' at Ignite; Word/Excel/PowerPoint now live inside agent, Autopilot persistent agents launch"
     ],
     "stories": 12,
@@ -156,7 +170,7 @@
     "lead": "Anthropic IPO Prices This Week as AI Sector Faces Its Biggest Test",
     "one_liners": [
       "Anthropic's $64B IPO prices Wednesday; orders 6x oversubscribed, $26B from 7 tech giants",
-      "EU holds first AI summit in Dublin; commits to 7 gigafactories but €500B funding gap remains",
+      "EU holds first AI summit in Dublin; commits to 7 gigafactories but \u20ac500B funding gap remains",
       "Nvidia crisis deepens: board approached Arm CEO as successor; US lawmakers push tighter chip controls",
       "Amazon secretly builds 'World Product Graph' to own all product data and block AI shopping agents",
       "Fed's Barr warns AI could trigger 'serious' job disruption and widen inequality; labor share at record low 52.8%",
@@ -174,7 +188,7 @@
     "lead": "Anthropic IPO Prices This Week as AI Sector Faces Its Biggest Test",
     "one_liners": [
       "Anthropic's $64B IPO prices Wednesday; orders 6x oversubscribed, $26B from 7 tech giants",
-      "EU holds first AI summit in Dublin; commits to 7 gigafactories but €500B funding gap remains",
+      "EU holds first AI summit in Dublin; commits to 7 gigafactories but \u20ac500B funding gap remains",
       "Nvidia crisis deepens: board approached Arm CEO as successor; US lawmakers push tighter chip controls",
       "Amazon secretly builds 'World Product Graph' to own all product data and block AI shopping agents",
       "Fed's Barr warns AI could trigger 'serious' job disruption and widen inequality; labor share at record low 52.8%",
@@ -200,7 +214,7 @@
       "EU proposes Digital Fairness Act targeting dark patterns and addictive design",
       "Meta tests internal prediction market 'Takes' with virtual currency",
       "Paytm gets RBI in-principle approval to revive digital wallet business",
-      "Italy fines Meta €805M for accessing Android users' photos without consent"
+      "Italy fines Meta \u20ac805M for accessing Android users' photos without consent"
     ],
     "stories": 12,
     "minutes": 14

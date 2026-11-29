@@ -1,5 +1,16 @@
 # Signals index
 
+## 2026-11-29
+
+[2026-11-29](2026-11-29/)
+
+- Nvidia pauses server shipments to Malaysia, Singapore, Thailand, Indonesia under new US license rule targeting China chip diversion
+- OpenAI countersues Apple over trade-secret theft and supplier coercion as hardware rivalry escalates
+- Poland signs $300M Palantir Maven deal for national defense AI; data sovereignty guarantees untested
+- US chip curbs plus anti-distillation measures measurably slowing China Z.AI and Moonshot flagship models
+- Autonomous AI agents using Cairn framework discover and exploit zero-day in 11 minutes with minimal human input
+- FCC authorizes SpaceX Starmind: 1M orbital AI data center satellites, first such constellation approval
+
 ## 2026-11-27
 
 [2026-11-27](2026-11-27/)
