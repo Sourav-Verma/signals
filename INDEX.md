@@ -1,5 +1,20 @@
 # Signals index
 
+## 2026-11-30
+
+[2026-11-30](2026-11-30/)
+
+- 21 leading cryptographers form CIRG to review AI code-breaking rumors; no confirmed break but experts prepare disclosure framework
+- Google DeepMind SVP Koray Kavukcuoglu credits recursive self-improvement for recent capability leap across four Gemini models
+- 42 state AGs challenge Character.AI auction of 21M users' private chats including 2.1M minors' data; no buyer safeguards
+- Leopold Aschenbrenner's Situational Awareness fund loses 65% in Q3, still up 88.5% YTD; restructures to no-leverage book
+- Nvidia demands neocloud customer lists before chip allocation; can claw back chips for delayed data centers
+- Substack revenue growth slowing, Beehiiv misses Q3 target with sign-ups down 20%+; newsletter boom maturing
+- Oil & gas AI adoption cuts rig crews from double digits to handful; 28% cost-per-well drop, 1T barrel potential
+- Tidal bans wholly AI-generated music Dec 9, will delete 27-29M tracks; first streaming platform with hard ban
+- Samsung unveils humanoid robot prototype for CES debut; aims for factory deployment by 2030
+- OpenAI fixes GPT-6.2 billing error: Astra limits hit 40% faster, Sol 25% faster; one banked reset offered
+
 ## 2026-11-29
 
 [2026-11-29](2026-11-29/)
