@@ -1,5 +1,16 @@
 # Signals index
 
+## 2026-12-01
+
+[2026-12-01](2026-12-01/)
+
+- Anthropic pauses next model training by 6+ weeks, proposes 60-90 day legislative speed limit on recursive self-improvement
+- Reuters survey: 16 cyber firms report 30-100% breach surge in October as AI agent tools automate attacks
+- Nvidia CEO Jensen Huang faces closed-door House hearings Tuesday, public Senate testimony Thursday over China chip sales
+- Amazon launches Quick Docs, Sheets, Slides — agent-first productivity suite to challenge Microsoft Office and Google Workspace
+- Anthropic lattice cryptography finding: theoretical weakness in post-quantum standards, no practical threat
+- OpenAI countersues Apple over trade secrets and hardware supplier coercion as AI device rivalry goes legal
+
 ## 2026-11-30
 
 [2026-11-30](2026-11-30/)
