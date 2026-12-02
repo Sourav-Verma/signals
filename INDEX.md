@@ -1,5 +1,16 @@
 # Signals index
 
+## 2026-12-02
+
+[2026-12-02](2026-12-02/)
+
+- Nvidia CEO Jensen Huang endures 10+ hour closed-door House grilling over affair with suspected Chinese spy and chip diversion allegations
+- Anthropic's encryption paper reveals theoretical lattice weakness requiring galactic-scale quantum compute; no practical threat to current systems
+- AWS re:Invent unleashes Ergo open-weight model, Trainium3SR inference chip, Greenlight automated reasoning, Quick agent-native apps, OpenAI partnership
+- Nvidia Kyber Galaxy space servers co-designed with SpaceX for Starmind orbital data centers: 72 Rubin GPUs in 1/3 rack volume
+- Apple escalates OpenAI lawsuit: hardware chief Tang Tan allegedly cloned MacBook with tens of thousands of confidential files
+- Leaked EU Chat Control 2.0 draft mandates mass scanning of private messages by administrative authority, bypassing courts
+
 ## 2026-12-01
 
 [2026-12-01](2026-12-01/)
