@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-03",
+    "lead": "Jensen Huang's 12-hour congressional testimony admits chip diversion to China",
+    "one_liners": [
+      "Nvidia CEO admits under oath chips reached China via Megaspeed ($13.3B contracts); contradicts 2025 denial; House calls it 'willful blindness'",
+      "Amazon launches Ergo open-weight model (1.1T params) + Trainium3SR chip hitting 2,200 tok/s on Ergo — 5x speedup",
+      "Google Gemini 4 Live launches with 3x speed boost and proactive video that watches camera feeds without being asked",
+      "Jeff Dean's Discovery Loop raises $1.2B seed — largest ever — backed by Hinton, LeCun, Doudna, 200+ angels",
+      "Motional goes fully driverless in Las Vegas via Uber app — no standalone app, no waitlist, first mainstream robotaxi UX",
+      "Character.ai sells for $24.7M in bankruptcy to undisclosed buyer; 42 state AGs object over minor data"
+    ],
+    "stories": 12,
+    "minutes": 16
+  },
+  {
     "date": "2026-12-02",
     "lead": "Nvidia CEO Jensen Huang grilled for 10 hours by Congress over China spy affair",
     "one_liners": [
@@ -37,7 +51,7 @@
       "Leopold Aschenbrenner's Situational Awareness fund loses 65% in Q3, still up 88.5% YTD; restructures to no-leverage book",
       "Nvidia demands neocloud customer lists before chip allocation; can claw back chips for delayed data centers",
       "Substack revenue growth slowing, Beehiiv misses Q3 target with sign-ups down 20%+; newsletter boom maturing",
-      "Oil & gas AI adoption cuts rig crews from double digits to handful; 28% cost-per-well drop, 1T barrel potential",
+      "Oil &amp; gas AI adoption cuts rig crews from double digits to handful; 28% cost-per-well drop, 1T barrel potential",
       "Tidal bans wholly AI-generated music Dec 9, will delete 27-29M tracks; first streaming platform with hard ban",
       "Samsung unveils humanoid robot prototype for CES debut; aims for factory deployment by 2030",
       "OpenAI fixes GPT-6.2 billing error: Astra limits hit 40% faster, Sol 25% faster; one banked reset offered"

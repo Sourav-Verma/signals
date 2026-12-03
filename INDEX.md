@@ -1,5 +1,16 @@
 # Signals index
 
+## 2026-12-03
+
+[2026-12-03](2026-12-03/)
+
+- Nvidia CEO admits under oath chips reached China via Megaspeed ($13.3B contracts); contradicts 2025 denial; House calls it 'willful blindness'
+- Amazon launches Ergo open-weight model (1.1T params) + Trainium3SR chip hitting 2,200 tok/s on Ergo — 5x speedup
+- Google Gemini 4 Live launches with 3x speed boost and proactive video that watches camera feeds without being asked
+- Jeff Dean's Discovery Loop raises $1.2B seed — largest ever — backed by Hinton, LeCun, Doudna, 200+ angels
+- Motional goes fully driverless in Las Vegas via Uber app — no standalone app, no waitlist, first mainstream robotaxi UX
+- Character.ai sells for $24.7M in bankruptcy to undisclosed buyer; 42 state AGs object over minor data
+
 ## 2026-12-02
 
 [2026-12-02](2026-12-02/)
