@@ -1,5 +1,15 @@
 # Signals index
 
+## 2026-12-04
+
+[2026-12-04](2026-12-04/)
+
+- Nvidia CEO Jensen Huang publicly admits advanced AI chips were smuggled to China, reversing years of denials, in bruising Senate testimony on affair with alleged Chinese spy
+- Eight tech giants join NSA in urgent call for post-quantum encryption migration after AI-accelerated cryptanalysis discoveries
+- Cloudflare pulls full post-quantum deadline from 2029 to 2027, citing AI-accelerated research as second driver beyond quantum computers
+- Amazon launches Ergo: 1.1T MoE open-weight model for agents at $1/$3 per M tokens, 400+ tokens/sec on Bedrock
+- OpenAI rolls out Dots agents to ChatGPT Plus worldwide ($20/mo), adds Wallet payments and Europe access
+
 ## 2026-12-03
 
 [2026-12-03](2026-12-03/)
