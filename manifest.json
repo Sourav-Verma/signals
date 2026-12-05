@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-05",
+    "lead": "Nvidia Delays 10-Q Filing, Admits Material Control Failures Amid Huang Probe",
+    "one_liners": [
+      "Nvidia delays 10-Q filing and admits material control failures as board probes CEO Jensen Huang's relationships and export compliance",
+      "OpenAI revenue stalls at $50B ARR, 20% below internal target, triggering broad AI stock selloff",
+      "Bitcoin plunges below $50K for first time in two years after NSA and Big Tech warn AI could crack encryption",
+      "China tests space-based missile interceptor, firing from orbit at Earth-launched missile in unprecedented demo",
+      "DoorDash discloses AI-assisted breach exposing customer contact data across four countries"
+    ],
+    "stories": 12,
+    "minutes": 18
+  },
+  {
     "date": "2026-12-04",
     "lead": "Nvidia CEO Jensen Huang grilled by Senate over China chip smuggling and spy affair",
     "one_liners": [

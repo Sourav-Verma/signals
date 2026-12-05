@@ -1,5 +1,15 @@
 # Signals index
 
+## 2026-12-05
+
+[2026-12-05](2026-12-05/)
+
+- Nvidia delays 10-Q filing and admits material control failures as board probes CEO Jensen Huang's relationships and export compliance
+- OpenAI revenue stalls at $50B ARR, 20% below internal target, triggering broad AI stock selloff
+- Bitcoin plunges below $50K for first time in two years after NSA and Big Tech warn AI could crack encryption
+- China tests space-based missile interceptor, firing from orbit at Earth-launched missile in unprecedented demo
+- DoorDash discloses AI-assisted breach exposing customer contact data across four countries
+
 ## 2026-12-04
 
 [2026-12-04](2026-12-04/)
