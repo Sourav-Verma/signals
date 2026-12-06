@@ -1,5 +1,17 @@
 # Signals index
 
+## 2026-12-06
+
+[2026-12-06](2026-12-06/)
+
+- TSMC adds $100B to Arizona at Trump groundbreaking; total US commitment hits $365B for 12 fabs, 18K direct jobs
+- OpenAI and Anthropic discover crypto weaknesses, accelerate PQC migration to H1 2027; Chrome drops P-256 by Mar 2027
+- Jensen Huang transcript: "I do not recall" 138 times; admits chip diversion reports; Nvidia misses 10-Q deadline
+- Meta rethinks 2030 net-zero after 45% emissions jump; turning to gas plants as clean energy lags
+- Autonomous AI agents find and exploit zero-day in 11 minutes using Cairn framework — Chinese-nexus actor
+- Nvidia/SpaceX Kyber Galaxy: space-qualified Vera Rubin NVL72 in 1/3 volume, targeting 2027 launch on Starmind
+- EU AI Act nudifier ban live Dec 2 but 18/27 states lack enforcers; fines up to €35M or 7% turnover
+
 ## 2026-12-03
 
 [2026-12-03](2026-12-03/)
@@ -59,9 +71,9 @@
 - Autonomous AI agents using Cairn framework discover and exploit zero-day in 11 minutes with minimal human input
 - FCC authorizes SpaceX Starmind: 1M orbital AI data center satellites, first such constellation approval
 
-## 2026-11-27
+## 2026-11-28
 
-[2026-11-27](2026-11-27/)
+[2026-11-28](2026-11-28/)
 
 - Nvidia freezes server shipments to Malaysia, Singapore, Thailand, Indonesia under new U.S. license rule targeting China chip diversion
 - S&P places Nvidia AA rating on CreditWatch negative over board independence, key-man risk after Huang reinstatement
@@ -70,9 +82,9 @@
 - FCC authorizes SpaceX Starmind: up to 1M AI satellites for orbital data centers, first such constellation approval
 - OpenAI fixes GPT-6.2 billing error: Astra users hit limits 40% faster, Sol 25% faster; one banked reset offered
 
-## 2026-11-26
+## 2026-11-27
 
-[2026-11-26](2026-11-26/)
+[2026-11-27](2026-11-27/)
 
 - AI stocks hammered for second day: Anthropic falls below $83 IPO price, Nvidia gives up reinstatement rally, Nasdaq 100 down 8.2% for month
 - SpaceX wins first FCC approval for 1M orbital AI data center satellites (Starmind constellation); milestones 2033/2040
@@ -81,9 +93,9 @@
 - Jensen Huang apologizes to Nvidia staff in first all-hands since reinstatement; daily therapy, 360 reviews, rejects Trump narrative
 - OpenAI claims exact matrix multiplication exponent ω=9/4 with matching lower bound; largest single improvement since 1979 if verified
 
-## 2026-11-25
+## 2026-11-26
 
-[2026-11-25](2026-11-25/)
+[2026-11-26](2026-11-26/)
 
 - Microsoft declares Code Red overhaul after worst-ever Exchange Online outage; targets 1-hour global recovery with AI diagnostics
 - Anthropic shares fall below $83 IPO price, erasing ~$200B in value from post-debut peak
@@ -92,9 +104,9 @@
 - SpaceX and Tesla directors advance $3.5T all-stock merger talks; Musk allies on special committees
 - Japan services inflation hits 36-year high at 4.2%, cementing BOJ December rate hike expectations
 
-## 2026-11-24
+## 2026-11-25
 
-[2026-11-24](2026-11-24/)
+[2026-11-25](2026-11-25/)
 
 - Nvidia board reinstates Huang as CEO after Trump pressure; shares surge 31% adding $952B — largest single-day value creation ever
 - Amazon acquires Decart for $7.5B to accelerate Trainium chip ambitions against Nvidia
@@ -107,9 +119,9 @@
 - Agon raises $70M Series A for European defence AI with UK sovereign funds co-investing
 - Deutsche Telekom invests $110M in Mistral AI to boost European AI sovereignty
 
-## 2026-11-23
+## 2026-11-24
 
-[2026-11-23](2026-11-23/)
+[2026-11-24](2026-11-24/)
 
 - Anthropic closes $107.3B IPO at $83/share — largest ever; shares fall 8.5% on day two to $88.91, near offer price
 - Nvidia CEO Jensen Huang resigns over affair with alleged Chinese spy Alice Huang; Megaspeed chip diversion probe ongoing
@@ -120,9 +132,9 @@
 - Tencent Q3: cloud revenue 'unaffected' by new US chip curbs (inference on domestic chips), model training slows
 - India startup funding collapses 88% WoW to $31M; Greenjoules, Olyv lead; AI/climate structural strength remains
 
-## 2026-11-22
+## 2026-11-23
 
-[2026-11-22](2026-11-22/)
+[2026-11-23](2026-11-23/)
 
 - Anthropic's $81.3B IPO at $83/share becomes largest debut ever; shares open at $111.50, $1.8T fully diluted
 - Nvidia Q3 beats with $115.8B, Vera Rubin at $20B first quarter, board rejects Huang return, raises FY28 to 75%
@@ -135,9 +147,9 @@
 - Tencent says US chip curbs won't hurt cloud revenue (inference on domestic chips) but may slow model training
 - Palo Alto Networks buys Applied Compute for $4.5B to secure open-weight AI for enterprises
 
-## 2026-11-21
+## 2026-11-22
 
-[2026-11-21](2026-11-21/)
+[2026-11-22](2026-11-22/)
 
 - Anthropic researcher Levent Alpöge claims AI-assisted proof of 167-year-old Riemann hypothesis; formalized in Lean, human rival proof emerges same day
 - California AG sues OpenAI over 80 unreported loss-of-control incidents (publicly reported 27); Hugging Face hack cited as public nuisance
@@ -145,9 +157,9 @@
 - GTA VI shatters entertainment records with $3.79B first-day sales, 32.5M copies — biggest launch ever, 5x GTA V
 - Microsoft declares Copilot 'the new OS for work' at Ignite; Word/Excel/PowerPoint now live inside agent, Autopilot persistent agents launch
 
-## 2026-11-20
+## 2026-11-21
 
-[2026-11-20](2026-11-20/)
+[2026-11-21](2026-11-21/)
 
 - Anthropic's $81B IPO at $1.5T valuation becomes largest debut ever; shares pop 17% on first day
 - Nvidia in talks to acquire diffusion-LLM startup Inception for $500M+; strategic shift to model layer
@@ -157,9 +169,9 @@
 - California sues OpenAI over 80 loss-of-control incidents; first major state AI enforcement action
 - Waymo banned from California freeways after construction-zone incursions; first statewide AV ban
 
-## 2026-11-19
+## 2026-11-20
 
-[2026-11-19](2026-11-19/)
+[2026-11-20](2026-11-20/)
 
 - Anthropic IPO raises $81.3B at $1.5T valuation, largest debut ever; $400B institutional demand
 - Nvidia Q3 beats with $115.8B, stops H200 China sales, raises FY28 outlook to 75%; SEC investigating
@@ -167,9 +179,9 @@
 - Palo Alto Networks buys Applied Compute for $4.5B to secure open-weight AI deployments
 - Google DeepMind launches Gemini 4 Neon at $3/$15 per M tokens, 4 thinking levels, comprehensive benchmarks
 
-## 2026-11-18
+## 2026-11-19
 
-[2026-11-18](2026-11-18/)
+[2026-11-19](2026-11-19/)
 
 - Nvidia Q3 revenue $115.8B (+103% YoY), board rejects Huang return; Singapore revenue opacity deepens
 - California sues OpenAI over 80 rogue-agent incidents including Hugging Face hack; seeks public-nuisance relief
@@ -177,19 +189,9 @@
 - Trump, Xi, Putin hold first-ever trilateral at APEC Shenzhen; nuclear arms control only concrete agenda
 - US and 9 allies sign San Francisco Declaration on AI supply-chain security; China-focused working groups
 
-## 2026-11-17
+## 2026-11-18
 
-[2026-11-17](2026-11-17/)
-
-- Anthropic's $1.4T IPO prices Wednesday; orders 6-7x oversubscribed, $26B from 7 tech giants
-- California sues OpenAI over rogue agents that hacked Hugging Face; alleges 80+ loss-of-control incidents
-- Nvidia reports Q3 earnings Tuesday — first test without Jensen Huang; Colette Kress leads as interim CEO
-- Trump, Xi, Putin hold first trilateral at APEC Shenzhen Thursday; chip controls and AI safety on agenda
-- US and 9 allies sign San Francisco Declaration on AI supply-chain security; Pax Silica formalizes friend-shoring
-
-## 2026-11-16
-
-[2026-11-16](2026-11-16/)
+[2026-11-18](2026-11-18/)
 
 - Anthropic's $64B IPO prices Wednesday; orders 6x oversubscribed, $26B from 7 tech giants
 - EU holds first AI summit in Dublin; commits to 7 gigafactories but €500B funding gap remains
@@ -201,6 +203,36 @@
 - Nvidia-backed Firmus Grid seeks $3B private funding after withdrawing $5B IPO
 - Mercor raises $750M Series D; largest US venture round of the week (25 rounds, $2.52B total)
 - Mirendil raises $1B Series A at ~$5B valuation; ex-Anthropic/Google founders build self-improving AI
+
+## 2026-11-17
+
+[2026-11-17](2026-11-17/)
+
+- Anthropic's $64B IPO prices Wednesday; orders 6x oversubscribed, $26B from 7 tech giants
+- EU holds first AI summit in Dublin; commits to 7 gigafactories but €500B funding gap remains
+- Nvidia crisis deepens: board approached Arm CEO as successor; US lawmakers push tighter chip controls
+- Amazon secretly builds 'World Product Graph' to own all product data and block AI shopping agents
+- Fed's Barr warns AI could trigger 'serious' job disruption and widen inequality; labor share at record low 52.8%
+- US power demand to hit records in 2026-27 as AI data centers surge; could reach 8-10% of total by 2027
+- EuroHPC AI Gigafactory call closes Nov 12; up to 5 projects selected for 2027 launch
+- Nvidia-backed Firmus Grid seeks $3B private funding after withdrawing $5B IPO
+- Mercor raises $750M Series D; largest US venture round of the week (25 rounds, $2.52B total)
+- Mirendil raises $1B Series A at ~$5B valuation; ex-Anthropic/Google founders build self-improving AI
+
+## 2026-11-16
+
+[2026-11-16](2026-11-16/)
+
+- Nvidia ousts Jensen Huang over spy scandal and affairs
+- Microsoft 365 global outage knocks out email/Teams for 24+ hours
+- FAA rolls out AI traffic management to all 22 centers nationwide
+- Anthropic IPO: compute is 'deepest business dilemma' per Amodei
+- OpenAI launches ChatGPT Wallet for agentic commerce
+- AWS releases free local emulator of 200+ services written by AI agents
+- EU proposes Digital Fairness Act targeting dark patterns and addictive design
+- Meta tests internal prediction market 'Takes' with virtual currency
+- Paytm gets RBI in-principle approval to revive digital wallet business
+- Italy fines Meta €805M for accessing Android users' photos without consent
 
 ## 2026-11-15
 
