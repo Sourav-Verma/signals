@@ -1,5 +1,15 @@
 # Signals index
 
+## 2026-12-07
+
+[2026-12-07](2026-12-07/)
+
+- NSA considers security clearances for AI cryptography work after OpenAI and Anthropic independently find mathematical weaknesses in internet encryption
+- DOJ opens criminal probe into Nvidias Alice Huang for potential Foreign Agents Registration Act violations
+- Apple discusses AI Agent App Store to reinvent iOS without replacing iPhone, protecting 40B in annual revenue
+- DoorDash confirms AI-powered breach exposing customer contact data across US, Canada, Australia, NZ
+- British MI6 chief warns AI peril is real, calls for global collective effort at Doha Forum
+
 ## 2026-12-05
 
 [2026-12-05](2026-12-05/)
