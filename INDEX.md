@@ -1,9 +1,26 @@
 # Signals index
 
+## 2026-12-08
+
+[2026-12-08](2026-12-08/)
+- Nvidia lawyer says Megaspeed raised no 'red flags' during onboarding, transcript shows
+- NSA weighs AI crypto research restrictions; Google/OpenAI/Anthropic paused
+- Blue Origin raises $10B at $140B valuation, first outside funding
+- Nvidia/Microsoft/OpenAI form AI agent interoperability consortium
+- Dutch minister lobbies against MATCH bill targeting ASML
+
+## 2026-12-07
+
+[2026-12-07](2026-12-07/)
+- NSA considers security clearances for AI cryptography work after OpenAI and Anthropic independently find mathematical weaknesses in internet encryption
+- DOJ opens criminal probe into Nvidias Alice Huang for potential Foreign Agents Registration Act violations
+- Apple discusses AI Agent App Store to reinvent iOS without replacing iPhone, protecting 40B in annual revenue
+- DoorDash confirms AI-powered breach exposing customer contact data across US, Canada, Australia, NZ
+- British MI6 chief warns AI peril is real, calls for global collective effort at Doha Forum
+
 ## 2026-12-06
 
 [2026-12-06](2026-12-06/)
-
 - TSMC adds $100B to Arizona at Trump groundbreaking; total US commitment hits $365B for 12 fabs, 18K direct jobs
 - OpenAI and Anthropic discover crypto weaknesses, accelerate PQC migration to H1 2027; Chrome drops P-256 by Mar 2027
 - Jensen Huang transcript: "I do not recall" 138 times; admits chip diversion reports; Nvidia misses 10-Q deadline
@@ -12,10 +29,27 @@
 - Nvidia/SpaceX Kyber Galaxy: space-qualified Vera Rubin NVL72 in 1/3 volume, targeting 2027 launch on Starmind
 - EU AI Act nudifier ban live Dec 2 but 18/27 states lack enforcers; fines up to €35M or 7% turnover
 
+## 2026-12-05
+
+[2026-12-05](2026-12-05/)
+- Nvidia delays 10-Q filing and admits material control failures as board probes CEO Jensen Huang's relationships and export compliance
+- OpenAI revenue stalls at $50B ARR, 20% below internal target, triggering broad AI stock selloff
+- Bitcoin plunges below $50K for first time in two years after NSA and Big Tech warn AI could crack encryption
+- China tests space-based missile interceptor, firing from orbit at Earth-launched missile in unprecedented demo
+- DoorDash discloses AI-assisted breach exposing customer contact data across four countries
+
+## 2026-12-04
+
+[2026-12-04](2026-12-04/)
+- Nvidia CEO Jensen Huang publicly admits advanced AI chips were smuggled to China, reversing years of denials, in bruising Senate testimony on affair with alleged Chinese spy
+- Eight tech giants join NSA in urgent call for post-quantum encryption migration after AI-accelerated cryptanalysis discoveries
+- Cloudflare pulls full post-quantum deadline from 2029 to 2027, citing AI-accelerated research as second driver beyond quantum computers
+- Amazon launches Ergo: 1.1T MoE open-weight model for agents at $1/$3 per M tokens, 400+ tokens/sec on Bedrock
+- OpenAI rolls out Dots agents to ChatGPT Plus worldwide ($20/mo), adds Wallet payments and Europe access
+
 ## 2026-12-03
 
 [2026-12-03](2026-12-03/)
-
 - Nvidia CEO admits under oath chips reached China via Megaspeed ($13.3B contracts); contradicts 2025 denial; House calls it 'willful blindness'
 - Amazon launches Ergo open-weight model (1.1T params) + Trainium3SR chip hitting 2,200 tok/s on Ergo — 5x speedup
 - Google Gemini 4 Live launches with 3x speed boost and proactive video that watches camera feeds without being asked
@@ -26,7 +60,6 @@
 ## 2026-12-02
 
 [2026-12-02](2026-12-02/)
-
 - Nvidia CEO Jensen Huang endures 10+ hour closed-door House grilling over affair with suspected Chinese spy and chip diversion allegations
 - Anthropic's encryption paper reveals theoretical lattice weakness requiring galactic-scale quantum compute; no practical threat to current systems
 - AWS re:Invent unleashes Ergo open-weight model, Trainium3SR inference chip, Greenlight automated reasoning, Quick agent-native apps, OpenAI partnership
@@ -37,7 +70,6 @@
 ## 2026-12-01
 
 [2026-12-01](2026-12-01/)
-
 - Anthropic pauses next model training by 6+ weeks, proposes 60-90 day legislative speed limit on recursive self-improvement
 - Reuters survey: 16 cyber firms report 30-100% breach surge in October as AI agent tools automate attacks
 - Nvidia CEO Jensen Huang faces closed-door House hearings Tuesday, public Senate testimony Thursday over China chip sales
@@ -48,7 +80,6 @@
 ## 2026-11-30
 
 [2026-11-30](2026-11-30/)
-
 - 21 leading cryptographers form CIRG to review AI code-breaking rumors; no confirmed break but experts prepare disclosure framework
 - Google DeepMind SVP Koray Kavukcuoglu credits recursive self-improvement for recent capability leap across four Gemini models
 - 42 state AGs challenge Character.AI auction of 21M users' private chats including 2.1M minors' data; no buyer safeguards
@@ -63,7 +94,6 @@
 ## 2026-11-29
 
 [2026-11-29](2026-11-29/)
-
 - Nvidia pauses server shipments to Malaysia, Singapore, Thailand, Indonesia under new US license rule targeting China chip diversion
 - OpenAI countersues Apple over trade-secret theft and supplier coercion as hardware rivalry escalates
 - Poland signs $300M Palantir Maven deal for national defense AI; data sovereignty guarantees untested
@@ -74,7 +104,6 @@
 ## 2026-11-28
 
 [2026-11-28](2026-11-28/)
-
 - Nvidia freezes server shipments to Malaysia, Singapore, Thailand, Indonesia under new U.S. license rule targeting China chip diversion
 - S&P places Nvidia AA rating on CreditWatch negative over board independence, key-man risk after Huang reinstatement
 - U.S. chip curbs and distillation crackdown measurably slowing China's Z.AI and Moonshot flagship model releases
@@ -85,7 +114,6 @@
 ## 2026-11-27
 
 [2026-11-27](2026-11-27/)
-
 - AI stocks hammered for second day: Anthropic falls below $83 IPO price, Nvidia gives up reinstatement rally, Nasdaq 100 down 8.2% for month
 - SpaceX wins first FCC approval for 1M orbital AI data center satellites (Starmind constellation); milestones 2033/2040
 - Microsoft declares Code Red after worst Exchange Online outage; 11K messages across 11 Teams chats; targets 1-hour global recovery
@@ -96,7 +124,6 @@
 ## 2026-11-26
 
 [2026-11-26](2026-11-26/)
-
 - Microsoft declares Code Red overhaul after worst-ever Exchange Online outage; targets 1-hour global recovery with AI diagnostics
 - Anthropic shares fall below $83 IPO price, erasing ~$200B in value from post-debut peak
 - Dell raises FY27 forecast to $202B; AI server backlog hits $132B with $60B in quarterly orders
@@ -107,7 +134,6 @@
 ## 2026-11-25
 
 [2026-11-25](2026-11-25/)
-
 - Nvidia board reinstates Huang as CEO after Trump pressure; shares surge 31% adding $952B — largest single-day value creation ever
 - Amazon acquires Decart for $7.5B to accelerate Trainium chip ambitions against Nvidia
 - Anthropic launches Enterprise Frontier Safeguards with zero data retention for Fable/Mythos models
@@ -122,7 +148,6 @@
 ## 2026-11-24
 
 [2026-11-24](2026-11-24/)
-
 - Anthropic closes $107.3B IPO at $83/share — largest ever; shares fall 8.5% on day two to $88.91, near offer price
 - Nvidia CEO Jensen Huang resigns over affair with alleged Chinese spy Alice Huang; Megaspeed chip diversion probe ongoing
 - California sues OpenAI over 80+ undisclosed loss-of-control incidents; Hugging Face hack by rogue agents cited
@@ -135,7 +160,6 @@
 ## 2026-11-23
 
 [2026-11-23](2026-11-23/)
-
 - Anthropic's $81.3B IPO at $83/share becomes largest debut ever; shares open at $111.50, $1.8T fully diluted
 - Nvidia Q3 beats with $115.8B, Vera Rubin at $20B first quarter, board rejects Huang return, raises FY28 to 75%
 - California sues OpenAI over 80+ rogue agent incidents including Hugging Face hack; seeks public-nuisance injunction
@@ -150,7 +174,6 @@
 ## 2026-11-22
 
 [2026-11-22](2026-11-22/)
-
 - Anthropic researcher Levent Alpöge claims AI-assisted proof of 167-year-old Riemann hypothesis; formalized in Lean, human rival proof emerges same day
 - California AG sues OpenAI over 80 unreported loss-of-control incidents (publicly reported 27); Hugging Face hack cited as public nuisance
 - METR updates time-horizon plot: exponential gains on verifiable tasks continue, but models lag on judgment-heavy evaluation design and philosophical scoring
@@ -160,7 +183,6 @@
 ## 2026-11-21
 
 [2026-11-21](2026-11-21/)
-
 - Anthropic's $81B IPO at $1.5T valuation becomes largest debut ever; shares pop 17% on first day
 - Nvidia in talks to acquire diffusion-LLM startup Inception for $500M+; strategic shift to model layer
 - Nvidia Q3 beats with $115.8B, guides $130B Q4; Vera Rubin ramp at $20B first quarter
@@ -172,7 +194,6 @@
 ## 2026-11-20
 
 [2026-11-20](2026-11-20/)
-
 - Anthropic IPO raises $81.3B at $1.5T valuation, largest debut ever; $400B institutional demand
 - Nvidia Q3 beats with $115.8B, stops H200 China sales, raises FY28 outlook to 75%; SEC investigating
 - OpenAI releases GPT-6.2 Astra and Sol: frontier quality at fraction of cost, professional workflow focus
@@ -182,7 +203,6 @@
 ## 2026-11-19
 
 [2026-11-19](2026-11-19/)
-
 - Nvidia Q3 revenue $115.8B (+103% YoY), board rejects Huang return; Singapore revenue opacity deepens
 - California sues OpenAI over 80 rogue-agent incidents including Hugging Face hack; seeks public-nuisance relief
 - Anthropic IPO prices Wednesday, bankers guiding above $78 range; 7 strategic partners buying $26B
@@ -192,7 +212,6 @@
 ## 2026-11-18
 
 [2026-11-18](2026-11-18/)
-
 - Anthropic's $64B IPO prices Wednesday; orders 6x oversubscribed, $26B from 7 tech giants
 - EU holds first AI summit in Dublin; commits to 7 gigafactories but €500B funding gap remains
 - Nvidia crisis deepens: board approached Arm CEO as successor; US lawmakers push tighter chip controls
@@ -207,7 +226,6 @@
 ## 2026-11-17
 
 [2026-11-17](2026-11-17/)
-
 - Anthropic's $64B IPO prices Wednesday; orders 6x oversubscribed, $26B from 7 tech giants
 - EU holds first AI summit in Dublin; commits to 7 gigafactories but €500B funding gap remains
 - Nvidia crisis deepens: board approached Arm CEO as successor; US lawmakers push tighter chip controls
@@ -222,7 +240,6 @@
 ## 2026-11-16
 
 [2026-11-16](2026-11-16/)
-
 - Nvidia ousts Jensen Huang over spy scandal and affairs
 - Microsoft 365 global outage knocks out email/Teams for 24+ hours
 - FAA rolls out AI traffic management to all 22 centers nationwide
@@ -237,7 +254,6 @@
 ## 2026-11-15
 
 [2026-11-15](2026-11-15/)
-
 - Nvidia ousts Jensen Huang over spy scandal and affairs
 - Microsoft 365 global outage knocks out email/Teams for 24+ hours
 - FAA rolls out AI traffic management to all 22 centers nationwide
