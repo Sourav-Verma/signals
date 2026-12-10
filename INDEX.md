@@ -1,13 +1,24 @@
 # Signals index
 
-## 2026-12-08
+## 2026-12-10
 
-[2026-12-08](2026-12-08/)
-- Nvidia lawyer says Megaspeed raised no 'red flags' during onboarding, transcript shows
-- NSA weighs AI crypto research restrictions; Google/OpenAI/Anthropic paused
-- Blue Origin raises $10B at $140B valuation, first outside funding
-- Nvidia/Microsoft/OpenAI form AI agent interoperability consortium
-- Dutch minister lobbies against MATCH bill targeting ASML
+[2026-12-10](2026-12-10/)
+- Nvidia files delayed 10-Q, adds 11 risk factors, warns of material export fines from Taiwan shipments, cuts Jensen Huang salary to $1 through FY2028
+- Microsoft's Brad Smith warns AI 'slipping beyond our control', proposes FDA-style pre-release testing and KYC for cloud services
+- California mandates human customer service within 15 minutes starting 2027 for companies with $500M+ revenue
+- RBI expert panel proposes phased quantum-safe framework (SETU) for Indian financial sector, full PQC adoption by 2029
+- Pebble to begin smart glasses manufacturing in India next month, targets 200% revenue growth to Rs 150 crore
+- Apple reportedly exploring App Store model for AI agents, bundling with existing apps via Siri
+- Ora raises $75M from Sequoia/Index/Bessemer to make web agent-ready, scores 45x token efficiency gap
+
+## 2026-12-09
+
+[2026-12-09](2026-12-09/)
+- DOJ unseals superseding indictment: Chinese exec Shao conspired with Super Micro founders to divert $2.5B in Nvidia servers to China via Megaspeed
+- Microsoft's Brad Smith demands FDA-style AI safety law by mid-2027 with government power to halt dangerous model releases
+- Anthropic bans all Claude users from encryption-breaking research, including vetted security professionals in Cyber Verification Program
+- EU designates AWS and Azure as DMA gatekeepers; Amazon to appeal, Microsoft says Google Cloud ignored
+- NYT acquires Letterboxd for $330M (22x EBITDA) as profitable community pillar in essential-subscription strategy
 
 ## 2026-12-07
 
