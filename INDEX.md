@@ -14,11 +14,21 @@
 ## 2026-12-09
 
 [2026-12-09](2026-12-09/)
-- DOJ unseals superseding indictment: Chinese exec Shao conspired with Super Micro founders to divert $2.5B in Nvidia servers to China via Megaspeed
+- US charges Chinese executive in $2.5B Nvidia chip smuggling scheme via Megaspeed
 - Microsoft's Brad Smith demands FDA-style AI safety law by mid-2027 with government power to halt dangerous model releases
 - Anthropic bans all Claude users from encryption-breaking research, including vetted security professionals in Cyber Verification Program
 - EU designates AWS and Azure as DMA gatekeepers; Amazon to appeal, Microsoft says Google Cloud ignored
 - NYT acquires Letterboxd for $330M (22x EBITDA) as profitable community pillar in essential-subscription strategy
+
+## 2026-12-08
+
+[2026-12-08](2026-12-08/)
+- Nvidia lawyer says Megaspeed raised no 'red flags' during onboarding, transcript shows
+- NSA weighs AI crypto research restrictions; Google/OpenAI/Anthropic paused
+- Blue Origin raises $10B at $140B valuation, first outside funding
+- Nvidia/Microsoft/OpenAI form AI agent interoperability consortium
+- Dutch minister lobbies against MATCH bill targeting ASML
+- Verizon acquires Fidium $6.5B for fiber expansion
 
 ## 2026-12-07
 

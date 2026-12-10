@@ -28,6 +28,19 @@
     "minutes": 18
   },
   {
+    "date": "2026-12-08",
+    "lead": "Nvidia lawyer says Megaspeed raised no 'red flags' during onboarding, transcript shows",
+    "one_liners": [
+      "NSA weighs AI crypto research restrictions; Google/OpenAI/Anthropic paused",
+      "Blue Origin raises $10B at $140B valuation, first outside funding",
+      "Nvidia/Microsoft/OpenAI form AI agent interoperability consortium",
+      "Dutch minister lobbies against MATCH bill targeting ASML",
+      "Verizon acquires Fidium $6.5B for fiber expansion"
+    ],
+    "stories": 12,
+    "minutes": 15
+  },
+  {
     "date": "2026-12-07",
     "lead": "NSA Weighs Restrictions on AI Cryptography Research as OpenAI and Anthropic Confirm Weaknesses",
     "one_liners": [
@@ -133,7 +146,7 @@
       "Leopold Aschenbrenner's Situational Awareness fund loses 65% in Q3, still up 88.5% YTD; restructures to no-leverage book",
       "Nvidia demands neocloud customer lists before chip allocation; can claw back chips for delayed data centers",
       "Substack revenue growth slowing, Beehiiv misses Q3 target with sign-ups down 20%+; newsletter boom maturing",
-      "Oil &amp; gas AI adoption cuts rig crews from double digits to handful; 28% cost-per-well drop, 1T barrel potential",
+      "Oil & gas AI adoption cuts rig crews from double digits to handful; 28% cost-per-well drop, 1T barrel potential",
       "Tidal bans wholly AI-generated music Dec 9, will delete 27-29M tracks; first streaming platform with hard ban",
       "Samsung unveils humanoid robot prototype for CES debut; aims for factory deployment by 2030",
       "OpenAI fixes GPT-6.2 billing error: Astra limits hit 40% faster, Sol 25% faster; one banked reset offered"
