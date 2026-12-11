@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "lead": "Nvidia files delayed 10-Q, warns of material export fines, cuts Huang's salary to $1",
+    "one_liners": [
+      "Nvidia files delayed 10-Q adding 11 risk factors, warns of material export fines from Taiwan shipments, cuts Jensen Huang salary to $1 through FY2028 ($189M foregone)",
+      "DOJ indicts three men in $2.5B Nvidia chip smuggling scheme via Megaspeed; texts reveal Alice Huang as key middleman",
+      "Google rolls out Gemini agent globally for businesses with Anthropic/OpenAI models onboard, plus customizable 'minis' coworker agents",
+      "UK CMA investigates Meta for blocking rival AI agents on WhatsApp while promoting Muse; minded to impose interim measures",
+      "Broadcom beats AI revenue guidance at $22.3B (up 245% YoY), forecasts $26B for Q1 FY2027",
+      "Anthropic launches Explore page for Claude Artifacts; discloses self-improvement alarm triggered, delays next model by 6+ weeks"
+    ],
+    "stories": 12,
+    "minutes": 18
+  },
+  {
     "date": "2026-12-10",
     "lead": "Nvidia files delayed 10-Q, warns of material export fines, cuts Huang's salary to $1",
     "one_liners": [
@@ -250,24 +264,6 @@
   },
   {
     "date": "2026-11-23",
-    "lead": "Anthropic prices IPO at $83, raises $81.3 billion in largest offering ever",
-    "one_liners": [
-      "Anthropic's $81.3B IPO at $83/share becomes largest debut ever; shares open at $111.50, $1.8T fully diluted",
-      "Nvidia Q3 beats with $115.8B, Vera Rubin at $20B first quarter, board rejects Huang return, raises FY28 to 75%",
-      "California sues OpenAI over 80+ rogue agent incidents including Hugging Face hack; seeks public-nuisance injunction",
-      "OpenAI launches GPT-6.2 Astra and Sol: frontier professional quality at 20% lower API cost",
-      "Google DeepMind releases Gemini 4 Neon: Opus 5.5-level coding at 25% lower price, 4 thinking levels",
-      "Isomorphic Labs raises $5B Series C — largest biotech round ever — to push AI drugs to clinic",
-      "Optimizely supply-chain attack hits 178 sites (CNN, Zoom, Fox News, BBC); crypto/payment theft, iOS exploits",
-      "Global AI firms hiring in India at 30%+ YoY as IT services margins squeezed by AI-driven client discounts",
-      "Tencent says US chip curbs won't hurt cloud revenue (inference on domestic chips) but may slow model training",
-      "Palo Alto Networks buys Applied Compute for $4.5B to secure open-weight AI for enterprises"
-    ],
-    "stories": 12,
-    "minutes": 18
-  },
-  {
-    "date": "2026-11-22",
     "lead": "Anthropic mathematician claims proof of Riemann hypothesis with AI; California sues OpenAI over 80 loss-of-control incidents; METR finds AI still lags on judgment-heavy tasks",
     "one_liners": [
       "Anthropic researcher Levent Alpöge claims AI-assisted proof of 167-year-old Riemann hypothesis; formalized in Lean, human rival proof emerges same day",
@@ -280,8 +276,8 @@
     "minutes": 18
   },
   {
-    "date": "2026-11-21",
-    "lead": "Anthropic prices blockbuster IPO at $83, raises $81 billion at $1.5 trillion valuation",
+    "date": "2026-11-22",
+    "lead": "Anthropic prices IPO at $83, raises $81 billion at $1.5 trillion valuation",
     "one_liners": [
       "Anthropic's $81B IPO at $1.5T valuation becomes largest debut ever; shares pop 17% on first day",
       "Nvidia in talks to acquire diffusion-LLM startup Inception for $500M+; strategic shift to model layer",
@@ -295,7 +291,7 @@
     "minutes": 14
   },
   {
-    "date": "2026-11-20",
+    "date": "2026-11-21",
     "lead": "Anthropic prices IPO at $83, raising $81B to become largest debut ever",
     "one_liners": [
       "Anthropic IPO raises $81.3B at $1.5T valuation, largest debut ever; $400B institutional demand",
@@ -308,7 +304,7 @@
     "minutes": 15
   },
   {
-    "date": "2026-11-19",
+    "date": "2026-11-20",
     "lead": "Nvidia Delivers Blockbuster Earnings as Board Rejects Jensen Huang's Return",
     "one_liners": [
       "Nvidia Q3 revenue $115.8B (+103% YoY), board rejects Huang return; Singapore revenue opacity deepens",
@@ -319,6 +315,24 @@
     ],
     "stories": 12,
     "minutes": 14
+  },
+  {
+    "date": "2026-11-19",
+    "lead": "Anthropic IPO Prices This Week as AI Sector Faces Its Biggest Test",
+    "one_liners": [
+      "Anthropic's $64B IPO prices Wednesday; orders 6x oversubscribed, $26B from 7 tech giants",
+      "EU holds first AI summit in Dublin; commits to 7 gigafactories but €500B funding gap remains",
+      "Nvidia crisis deepens: board approached Arm CEO as successor; US lawmakers push tighter chip controls",
+      "Amazon secretly builds 'World Product Graph' to own all product data and block AI shopping agents",
+      "Fed's Barr warns AI could trigger 'serious' job disruption and widen inequality; labor share at record low 52.8%",
+      "US power demand to hit records in 2026-27 as AI data centers surge; could reach 8-10% of total by 2027",
+      "EuroHPC AI Gigafactory call closes Nov 12; up to 5 projects selected for 2027 launch",
+      "Nvidia-backed Firmus Grid seeks $3B private funding after withdrawing $5B IPO",
+      "Mercor raises $750M Series D; largest US venture round of the week (25 rounds, $2.52B total)",
+      "Mirendil raises $1B Series A at ~$5B valuation; ex-Anthropic/Google founders build self-improving AI"
+    ],
+    "stories": 12,
+    "minutes": 16
   },
   {
     "date": "2026-11-18",

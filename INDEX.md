@@ -1,5 +1,15 @@
 # Signals index
 
+## 2026-12-11
+
+[2026-12-11](2026-12-11/)
+- Nvidia files delayed 10-Q adding 11 risk factors, warns of material export fines from Taiwan shipments, cuts Jensen Huang salary to $1 through FY2028 ($189M foregone)
+- DOJ indicts three men in $2.5B Nvidia chip smuggling scheme via Megaspeed; texts reveal Alice Huang as key middleman
+- Google rolls out Gemini agent globally for businesses with Anthropic/OpenAI models onboard, plus customizable 'minis' coworker agents
+- UK CMA investigates Meta for blocking rival AI agents on WhatsApp while promoting Muse; minded to impose interim measures
+- Broadcom beats AI revenue guidance at $22.3B (up 245% YoY), forecasts $26B for Q1 FY2027
+- Anthropic launches Explore page for Claude Artifacts; discloses self-improvement alarm triggered, delays next model by 6+ weeks
+
 ## 2026-12-10
 
 [2026-12-10](2026-12-10/)
