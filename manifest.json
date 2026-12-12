@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-12",
+    "lead": "Nvidia files delayed 10-Q, warns of material export fines, cuts Huang's salary to $1",
+    "one_liners": [
+      "Nvidia's delayed 10-Q adds 11 risk factors, warns of material export fines from Taiwan shipments, cuts Jensen Huang salary to $1 through FY2028 ($189M foregone)",
+      "DOJ indicts three men in $2.5B Nvidia chip smuggling scheme via Megaspeed; texts reveal Alice Huang as key middleman",
+      "OpenAI launches GPT-6.3 Astra with native audio-video understanding and 24-hour persistent mode in Codex/API",
+      "Google rolls out Gemini agent globally for businesses with Anthropic/OpenAI models onboard, plus customizable 'minis' coworker agents",
+      "UK CMA investigates Meta for blocking rival AI agents on WhatsApp while promoting Muse; minded to impose interim measures",
+      "Broadcom beats AI revenue guidance at $22.3B (up 245% YoY), forecasts $26B for Q1 FY2027"
+    ],
+    "stories": 12,
+    "minutes": 18
+  },
+  {
     "date": "2026-12-11",
     "lead": "Nvidia files delayed 10-Q, warns of material export fines, cuts Huang's salary to $1",
     "one_liners": [

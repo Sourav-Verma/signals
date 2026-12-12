@@ -1,5 +1,15 @@
 # Signals index
 
+## 2026-12-12
+
+[2026-12-12](2026-12-12/)
+- Nvidia's delayed 10-Q adds 11 risk factors, warns of material export fines from Taiwan shipments, cuts Jensen Huang salary to $1 through FY2028 ($189M foregone)
+- DOJ indicts three men in $2.5B Nvidia chip smuggling scheme via Megaspeed; texts reveal Alice Huang as key middleman
+- OpenAI launches GPT-6.3 Astra with native audio-video understanding and 24-hour persistent mode in Codex/API
+- Google rolls out Gemini agent globally for businesses with Anthropic/OpenAI models onboard, plus customizable 'minis' coworker agents
+- UK CMA investigates Meta for blocking rival AI agents on WhatsApp while promoting Muse; minded to impose interim measures
+- Broadcom beats AI revenue guidance at $22.3B (up 245% YoY), forecasts $26B for Q1 FY2027
+
 ## 2026-12-11
 
 [2026-12-11](2026-12-11/)
@@ -225,20 +235,25 @@
 ## 2026-11-20
 
 [2026-11-20](2026-11-20/)
-- Anthropic IPO raises $81.3B at $1.5T valuation, largest debut ever; $400B institutional demand
-- Nvidia Q3 beats with $115.8B, stops H200 China sales, raises FY28 outlook to 75%; SEC investigating
-- OpenAI releases GPT-6.2 Astra and Sol: frontier quality at fraction of cost, professional workflow focus
-- Palo Alto Networks buys Applied Compute for $4.5B to secure open-weight AI deployments
-- Google DeepMind launches Gemini 4 Neon at $3/$15 per M tokens, 4 thinking levels, comprehensive benchmarks
-
-## 2026-11-19
-
-[2026-11-19](2026-11-19/)
 - Nvidia Q3 revenue $115.8B (+103% YoY), board rejects Huang return; Singapore revenue opacity deepens
 - California sues OpenAI over 80 rogue-agent incidents including Hugging Face hack; seeks public-nuisance relief
 - Anthropic IPO prices Wednesday, bankers guiding above $78 range; 7 strategic partners buying $26B
 - Trump, Xi, Putin hold first-ever trilateral at APEC Shenzhen; nuclear arms control only concrete agenda
 - US and 9 allies sign San Francisco Declaration on AI supply-chain security; China-focused working groups
+
+## 2026-11-19
+
+[2026-11-19](2026-11-19/)
+- Anthropic's $64B IPO prices Wednesday; orders 6x oversubscribed, $26B from 7 tech giants
+- EU holds first AI summit in Dublin; commits to 7 gigafactories but €500B funding gap remains
+- Nvidia crisis deepens: board approached Arm CEO as successor; US lawmakers push tighter chip controls
+- Amazon secretly builds 'World Product Graph' to own all product data and block AI shopping agents
+- Fed's Barr warns AI could trigger 'serious' job disruption and widen inequality; labor share at record low 52.8%
+- US power demand to hit records in 2026-27 as AI data centers surge; could reach 8-10% of total by 2027
+- EuroHPC AI Gigafactory call closes Nov 12; up to 5 projects selected for 2027 launch
+- Nvidia-backed Firmus Grid seeks $3B private funding after withdrawing $5B IPO
+- Mercor raises $750M Series D; largest US venture round of the week (25 rounds, $2.52B total)
+- Mirendil raises $1B Series A at ~$5B valuation; ex-Anthropic/Google founders build self-improving AI
 
 ## 2026-11-18
 
