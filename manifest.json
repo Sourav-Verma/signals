@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-13",
+    "lead": "OpenAI releases GPT-6.3 Astra with native audio-video, 24-hour persistent mode, and leading cost-performance",
+    "one_liners": [
+      "OpenAI launches GPT-6.3 Astra with native audio/video understanding, 24-hour persistent mode, and 3x usage for subscribers at unchanged API pricing",
+      "Anthropic's Model 7 pushes automated AI R&D risk to 'uncertain'; alignment risk rises; next frontier pretraining delayed to January",
+      "Broadcom raises FY2027 AI outlook to $125B, ships 4 custom XPUs to 4 model builders in FY2027, XPU revenue up 5x in two years",
+      "DOJ unseals $2.5B Nvidia chip-smuggling indictment; dummy servers, Alice Huang as middleman, Megaspeed ties to Chinese military",
+      "Google rolls out Gemini agent globally with 'minis' AI coworkers; adds Claude and OpenAI model choice alongside Gemini 4 Neon",
+      "UK CMA investigates Meta blocking rival AI agents on WhatsApp (92% UK share); minded to impose interim measures restoring access"
+    ],
+    "stories": 12,
+    "minutes": 19
+  },
+  {
     "date": "2026-12-12",
     "lead": "Nvidia files delayed 10-Q, warns of material export fines, cuts Huang's salary to $1",
     "one_liners": [
