@@ -1,5 +1,15 @@
 # Signals index
 
+## 2026-12-14
+
+[2026-12-14](2026-12-14/)
+- OpenAI launches GPT-6.3 Astra with native audio/video understanding, 24-hour persistent mode, and 3x usage for subscribers at unchanged API pricing
+- Anthropic's Model 7 pushes automated AI R&D risk to 'uncertain'; alignment risk rises; next frontier pretraining delayed to January
+- Broadcom raises FY2027 AI outlook to $125B, ships 4 custom XPUs to 4 model builders in FY2027, XPU revenue up 5x in two years
+- DOJ unseals $2.5B Nvidia chip-smuggling indictment; dummy servers, Alice Huang as middleman, Megaspeed ties to Chinese military
+- Google rolls out Gemini agent globally with 'minis' AI coworkers; adds Claude and OpenAI model choice alongside Gemini 4 Neon
+- UK CMA investigates Meta blocking rival AI agents on WhatsApp (92% UK share); minded to impose interim measures restoring access
+
 ## 2026-12-13
 
 [2026-12-13](2026-12-13/)
