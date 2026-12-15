@@ -1,5 +1,21 @@
 # Signals index
 
+## 2026-12-15
+
+[2026-12-15](2026-12-15/)
+- OpenAI releases Skydive: voice-driven computer control on macOS at 17x speed via GPT-6.1 Terra live video feed; 2-min OSWorld tasks vs 11-min prior
+- Cloudflare signs $8.6B+ seven-year deal with unnamed US AI lab; $7.9B for CPU infrastructure, raises full-year revenue outlook to ~$3B
+- Oracle backlog falls to $638B despite $42B new deals; US remote-access chip rule forces contract removals for Chinese data centers
+- ClickHouse raises $500M at $25.5B valuation, expects $500M ARR by year-end, targets 2028 IPO
+- Perplexity closes at $35B valuation (up 75% from August) with Nvidia participation; answer engine expands to shopping/finance
+- Google Gemini agent free for personal use in US/CA/AU/KR; calls, purchases via Google Pay, 70+ languages on Live
+- UK CMA imposes interim order on Meta: rival AI agents must stay on WhatsApp (92% UK share); investigation into Muse self-preferencing
+- South Korea launches free 'AI for All' on domestic models (SKT, KT, Kakao); claims 90% of paid foreign AI performance
+- UK PM Burnham warns of 'significant moment in human history' early 2027 after tech leader call; pushes Manchester Compact at G20
+- Monzo raises $500M at $9.4B valuation (up 59% in 14 months); 17M customers, eyes Europe expansion
+- OpenAI explores Telangana investment roadmap for AI compute, data centers, and digital security suite for governments
+- DeepSeek releases V4.1-Flash-1214: MIT-licensed 550B MoE with parallel tool calls, trained on Nvidia+Huawei Ascend 950DT
+
 ## 2026-12-14
 
 [2026-12-14](2026-12-14/)
