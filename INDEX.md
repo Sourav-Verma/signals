@@ -1,5 +1,15 @@
 # Signals index
 
+## 2026-12-16
+
+[2026-12-16](2026-12-16/)
+- OpenAI's Altman and Brockman pitch Congress and G20 for a U.S. federal AI agency with dual mandate (safety + access) plus an international body for harmonized standards
+- Google launches Lyria 4: music model that plans timestamped song outlines before generating 48kHz audio up to 5 minutes, with section editing, stem swaps, genre flips, and audio references
+- Anthropic, OpenAI, and Meta disrupt Russian recruitment operation (Skala Technologies, 52+ people) using AI to deceptively recruit foreigners into Russian military via fake job/visa fronts
+- Trump and Xi agree to discuss AI guardrails bilaterally at G20; U.S. rejects global regulatory body but accepts 'Super Intelligence' terminology in communique footnote
+- Google releases Gemini Decision 2: frontier decision model tying for #1 on Artificial Analysis Index (79), 120-170ms latency, native multimodal, 256K context, $0.10/M input tokens
+- Tesla wins EU-wide approval for assisted driving system across 27 countries after Dutch RDW consultations; name change, speed limits, improved monitoring required
+
 ## 2026-12-15
 
 [2026-12-15](2026-12-15/)
