@@ -1,5 +1,14 @@
 # Signals index
 
+## 2026-12-17
+
+[2026-12-17](2026-12-17/)
+- Four states sue major AI companies to halt high-risk development until independent safety verification
+- Anthropic in talks for $17B chip financing, first deal under Nvidia's $500B program
+- Samsung triples Texas investment to $133B, adds three 2nm fabs
+- Google pays $1B FTC settlement, lets schools opt out of AI search
+- SpaceX developing custom AI chip with Broadcom for TSMC fabrication
+
 ## 2026-12-16
 
 [2026-12-16](2026-12-16/)

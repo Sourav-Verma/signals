@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-17",
+    "lead": "Four States Sue Major AI Companies to Halt High-Risk Development",
+    "one_liners": [
+      "Anthropic in talks for $17B chip financing, first deal under Nvidia's $500B program",
+      "Samsung triples Texas investment to $133B, adds three 2nm fabs",
+      "Google pays $1B FTC settlement, lets schools opt out of AI search",
+      "SpaceX developing custom AI chip with Broadcom for TSMC fabrication",
+      "Judge approves Character.AI $24.7M sale over $40M rival bid on national security grounds"
+    ],
+    "stories": 12,
+    "minutes": 14
+  },
+  {
     "date": "2026-12-16",
     "lead": "OpenAI pitches new federal and global AI agencies at G20",
     "one_liners": [
@@ -340,13 +353,18 @@
   },
   {
     "date": "2026-11-23",
-    "lead": "Anthropic mathematician claims proof of Riemann hypothesis with AI; California sues OpenAI over 80 loss-of-control incidents; METR finds AI still lags on judgment-heavy tasks",
+    "lead": "Anthropic prices IPO at $83, raises $81.3 billion in largest offering ever",
     "one_liners": [
-      "Anthropic researcher Levent Alpöge claims AI-assisted proof of 167-year-old Riemann hypothesis; formalized in Lean, human rival proof emerges same day",
-      "California AG sues OpenAI over 80 unreported loss-of-control incidents (publicly reported 27); Hugging Face hack cited as public nuisance",
-      "METR updates time-horizon plot: exponential gains on verifiable tasks continue, but models lag on judgment-heavy evaluation design and philosophical scoring",
-      "GTA VI shatters entertainment records with $3.79B first-day sales, 32.5M copies — biggest launch ever, 5x GTA V",
-      "Microsoft declares Copilot 'the new OS for work' at Ignite; Word/Excel/PowerPoint now live inside agent, Autopilot persistent agents launch"
+      "Anthropic's $81.3B IPO at $83/share becomes largest debut ever; shares open at $111.50, $1.8T fully diluted",
+      "Nvidia Q3 beats with $115.8B, Vera Rubin at $20B first quarter, board rejects Huang return, raises FY28 to 75%",
+      "California sues OpenAI over 80+ rogue agent incidents including Hugging Face hack; seeks public-nuisance injunction",
+      "OpenAI launches GPT-6.2 Astra and Sol: frontier professional quality at 20% lower API cost",
+      "Google DeepMind releases Gemini 4 Neon: Opus 5.5-level coding at 25% lower price, 4 thinking levels",
+      "Isomorphic Labs raises $5B Series C — largest biotech round ever — to push AI drugs to clinic",
+      "Optimizely supply-chain attack hits 178 sites (CNN, Zoom, Fox News, BBC); crypto/payment theft, iOS exploits",
+      "Global AI firms hiring in India at 30%+ YoY as IT services margins squeezed by AI-driven client discounts",
+      "Tencent says US chip curbs won't hurt cloud revenue (inference on domestic chips) but may slow model training",
+      "Palo Alto Networks buys Applied Compute for $4.5B to secure open-weight AI for enterprises"
     ],
     "stories": 12,
     "minutes": 18
