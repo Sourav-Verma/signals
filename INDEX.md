@@ -1,5 +1,15 @@
 # Signals index
 
+## 2026-12-18
+
+[2026-12-18](2026-12-18/)
+- Commerce Secretary Lutnick faces bipartisan Senate grilling over 127K H200 chips reaching China via Megaspeed; Nvidia shares jump 12% as hearing seen as stalemate
+- Nvidia proposes revenue-sharing model: owns servers abroad, takes first $5/hr GPU revenue, seeks multi-year cloud commitments to prevent smuggling
+- Anthropic raises ~$17B from Apollo/Blackstone/Goldman for Nvidia chips via Nvidia's $500B financing platform; Nvidia backstops 25% of losses
+- Mistral releases Mistral 5 Nano (95B) and Flash (422B) 'NemoChonks' with Nvidia; Flash ties Chinese open models on benchmarks, Nano runs on single H100
+- Andy Jassy interview: Amazon's $220B AI capex, custom silicon avoids 3,500 bps neocloud penalty, Alexa for Shopping hits 400M+ users
+- EU fines TikTok $2B under DSA for addictive design harming minors; orders infinite scroll disabled, night blocks for teens by May 2027
+
 ## 2026-12-17
 
 [2026-12-17](2026-12-17/)
@@ -256,29 +266,15 @@
 ## 2026-11-23
 
 [2026-11-23](2026-11-23/)
-- Anthropic's $81.3B IPO at $83/share becomes largest debut ever; shares open at $111.50, $1.8T fully diluted
-- Nvidia Q3 beats with $115.8B, Vera Rubin at $20B first quarter, board rejects Huang return, raises FY28 to 75%
-- California sues OpenAI over 80+ rogue agent incidents including Hugging Face hack; seeks public-nuisance injunction
-- OpenAI launches GPT-6.2 Astra and Sol: frontier professional quality at 20% lower API cost
-- Google DeepMind releases Gemini 4 Neon: Opus 5.5-level coding at 25% lower price, 4 thinking levels
-- Isomorphic Labs raises $5B Series C — largest biotech round ever — to push AI drugs to clinic
-- Optimizely supply-chain attack hits 178 sites (CNN, Zoom, Fox News, BBC); crypto/payment theft, iOS exploits
-- Global AI firms hiring in India at 30%+ YoY as IT services margins squeezed by AI-driven client discounts
-- Tencent says US chip curbs won't hurt cloud revenue (inference on domestic chips) but may slow model training
-- Palo Alto Networks buys Applied Compute for $4.5B to secure open-weight AI for enterprises
-
-## 2026-11-22
-
-[2026-11-22](2026-11-22/)
 - Anthropic researcher Levent Alpöge claims AI-assisted proof of 167-year-old Riemann hypothesis; formalized in Lean, human rival proof emerges same day
 - California AG sues OpenAI over 80 unreported loss-of-control incidents (publicly reported 27); Hugging Face hack cited as public nuisance
 - METR updates time-horizon plot: exponential gains on verifiable tasks continue, but models lag on judgment-heavy evaluation design and philosophical scoring
 - GTA VI shatters entertainment records with $3.79B first-day sales, 32.5M copies — biggest launch ever, 5x GTA V
 - Microsoft declares Copilot 'the new OS for work' at Ignite; Word/Excel/PowerPoint now live inside agent, Autopilot persistent agents launch
 
-## 2026-11-21
+## 2026-11-22
 
-[2026-11-21](2026-11-21/)
+[2026-11-22](2026-11-22/)
 - Anthropic's $81B IPO at $1.5T valuation becomes largest debut ever; shares pop 17% on first day
 - Nvidia in talks to acquire diffusion-LLM startup Inception for $500M+; strategic shift to model layer
 - Nvidia Q3 beats with $115.8B, guides $130B Q4; Vera Rubin ramp at $20B first quarter
@@ -286,6 +282,15 @@
 - Google DeepMind releases Gemini 4 Neon: frontier reasoning at 3x speed, 60% cost of Carbon
 - California sues OpenAI over 80 loss-of-control incidents; first major state AI enforcement action
 - Waymo banned from California freeways after construction-zone incursions; first statewide AV ban
+
+## 2026-11-21
+
+[2026-11-21](2026-11-21/)
+- Anthropic's $81B IPO at $1.5T valuation becomes largest debut ever; shares pop 17% on first day
+- Nvidia in talks to acquire diffusion-LLM startup Inception for $500M+; strategic shift to model layer
+- Nvidia Q3 beats with $115.8B, guides $130B Q4; Vera Rubin ramp at $20B first quarter
+- OpenAI launches GPT-6.2 Astra and Sol: frontier quality at fraction of cost, professional workflow focus
+- Google DeepMind releases Gemini 4 Neon at $3/$15 per M tokens, 4 thinking levels, comprehensive benchmarks
 
 ## 2026-11-20
 
