@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-19",
+    "lead": "Lutnick Grilled on Nvidia Chip Exports as Shares Surge 12%",
+    "one_liners": [
+      "Commerce Secretary Lutnick faces bipartisan Senate grilling over 127K H200 chips reaching China via Megaspeed; Nvidia shares jump 12% as hearing seen as stalemate",
+      "Google launches Gemini Helium, replacing month-old Hydrogen; 40% fewer tokens, 20-30% coding cost cut, scores 55 on AA Intelligence Index",
+      "Anthropic in talks for $17B debt to buy Nvidia chips under Nvidia's $500B financing platform; Nvidia may backstop 25%",
+      "Mistral unveils Mistral 5 Nano (95B) and Flash (422B) open-weight MoE models with Nvidia; Flash matches Chinese open models at smaller size",
+      "EU fines TikTok €1.91B ($2B) under DSA for addictive design harming minors; orders infinite scroll disabled, night blocks for teens by May 2027",
+      "OpenAI launches GPT-Live-1.2 with full-duplex video: listens, speaks, sees simultaneously; wins 4/5 video and voice benchmarks"
+    ],
+    "stories": 12,
+    "minutes": 20
+  },
+  {
     "date": "2026-12-18",
     "lead": "Lutnick Grilled on Nvidia Chip Exports as Shares Surge 12%",
     "one_liners": [
