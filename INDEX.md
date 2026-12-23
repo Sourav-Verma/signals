@@ -1,5 +1,14 @@
 # Signals index
 
+## 2026-12-23
+
+[2026-12-23](2026-12-23/)
+- Anthropic's Model 8 completes training; METR audit finds internal safety controls cannot detect rogue AI agents
+- U.S. Congress passes sweeping chip export controls as Nvidia shares halve from October peak
+- S&P cuts Nvidia credit rating citing senior management failure
+- UK financial firms hit record cyber incidents as AI-powered attacks surge
+- Mistral launches Discovery, a Bell Labs-style open science research team
+
 ## 2026-12-19
 
 [2026-12-19](2026-12-19/)
