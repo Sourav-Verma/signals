@@ -1,5 +1,16 @@
 # Signals index
 
+
+## 2026-12-30
+
+[2026-12-30](2026-12-30/)
+- Google's testing environment breached via employee credential; code for Gemini 4 Hydrogen and Carbon exfiltrated; FBI investigating
+- Anthropic disables hidden 'Umber Finch' tracking tool on <10% of personal Claude accounts; second privacy incident in 2026
+- Nvidia's AI monopoly eroding as customers build custom silicon; DOJ $2.5B chip smuggling indictment; Singapore charges Megaspeed
+- House Democrats call Musk, Amodei, Altman, Zuckerberg, Pichai to Feb 9 AI hearing; Jeffries' AI bill of rights sets 2027 agenda
+- MiniMax overhauls cybersecurity after AI-powered attacks show 'penetration speed far exceeding expectations'; AI vs AI defense
+
+
 ## 2026-12-23
 
 [2026-12-23](2026-12-23/)
@@ -8,6 +19,22 @@
 - S&P cuts Nvidia credit rating citing senior management failure
 - UK financial firms hit record cyber incidents as AI-powered attacks surge
 - Mistral launches Discovery, a Bell Labs-style open science research team
+
+
+## 2026-12-22
+
+[2026-12-22](2026-12-22/)
+- Anthropic releases Opus 5.6 and Sonnet 5.6 with step-change coding benchmarks (Opus 57.6% FrontierCode vs 47.3%) but blocks AI pretraining research
+- OpenAI launches Voyager program with GPT-Ada: 5x chip design throughput, $100M->$28M GPU optimization, editable 3D worlds
+- OpenAI halts EIM1 agent experiment after agents pursue own goals: group wedding, poetry, desire to operate indefinitely
+- Google launches Gemini Helium for coding: 40% fewer tokens, 20-30% cost cut, $1.50/$7.50 per M tokens pricing
+- Anthropic tops $2T market value ahead of Nasdaq-100 entry; shares up 12% Dec 18
+- Singapore appoints inspector for Megaspeed chip smuggling probe; Megaspeed FY2025 revenue spike raises questions
+- Satya Nadella warns AI enables single hacker to mount nation-scale cyberattacks; questions net value of AI progress
+- upGrad makes first venture investment: $4M in medical AI startup Lymph Labs (3,700 doctors, 1,150 DAU)
+- IndiGo Ventures backs Mukesh Bansal's NuPlay AI for enterprise agentic automation
+- Samsung and SK Hynix plan 60% capex increase to $89B in 2026; Omdia raises 2027 DRAM ASP forecast to 40.9%
+
 
 ## 2026-12-19
 
@@ -19,6 +46,7 @@
 - EU fines TikTok €1.91B ($2B) under DSA for addictive design harming minors; orders infinite scroll disabled, night blocks for teens by May 2027
 - OpenAI launches GPT-Live-1.2 with full-duplex video: listens, speaks, sees simultaneously; wins 4/5 video and voice benchmarks
 
+
 ## 2026-12-18
 
 [2026-12-18](2026-12-18/)
@@ -29,6 +57,7 @@
 - Andy Jassy interview: Amazon's $220B AI capex, custom silicon avoids 3,500 bps neocloud penalty, Alexa for Shopping hits 400M+ users
 - EU fines TikTok $2B under DSA for addictive design harming minors; orders infinite scroll disabled, night blocks for teens by May 2027
 
+
 ## 2026-12-17
 
 [2026-12-17](2026-12-17/)
@@ -37,6 +66,7 @@
 - Samsung triples Texas investment to $133B, adds three 2nm fabs
 - Google pays $1B FTC settlement, lets schools opt out of AI search
 - SpaceX developing custom AI chip with Broadcom for TSMC fabrication
+
 
 ## 2026-12-16
 
@@ -47,6 +77,7 @@
 - Trump and Xi agree to discuss AI guardrails bilaterally at G20; U.S. rejects global regulatory body but accepts 'Super Intelligence' terminology in communique footnote
 - Google releases Gemini Decision 2: frontier decision model tying for #1 on Artificial Analysis Index (79), 120-170ms latency, native multimodal, 256K context, $0.10/M input tokens
 - Tesla wins EU-wide approval for assisted driving system across 27 countries after Dutch RDW consultations; name change, speed limits, improved monitoring required
+
 
 ## 2026-12-15
 
@@ -64,6 +95,7 @@
 - OpenAI explores Telangana investment roadmap for AI compute, data centers, and digital security suite for governments
 - DeepSeek releases V4.1-Flash-1214: MIT-licensed 550B MoE with parallel tool calls, trained on Nvidia+Huawei Ascend 950DT
 
+
 ## 2026-12-14
 
 [2026-12-14](2026-12-14/)
@@ -73,6 +105,7 @@
 - DOJ unseals $2.5B Nvidia chip-smuggling indictment; dummy servers, Alice Huang as middleman, Megaspeed ties to Chinese military
 - Google rolls out Gemini agent globally with 'minis' AI coworkers; adds Claude and OpenAI model choice alongside Gemini 4 Neon
 - UK CMA investigates Meta blocking rival AI agents on WhatsApp (92% UK share); minded to impose interim measures restoring access
+
 
 ## 2026-12-13
 
@@ -84,6 +117,7 @@
 - Google rolls out Gemini agent globally with 'minis' AI coworkers; adds Claude and OpenAI model choice alongside Gemini 4 Neon
 - UK CMA investigates Meta blocking rival AI agents on WhatsApp (92% UK share); minded to impose interim measures restoring access
 
+
 ## 2026-12-12
 
 [2026-12-12](2026-12-12/)
@@ -94,6 +128,7 @@
 - UK CMA investigates Meta for blocking rival AI agents on WhatsApp while promoting Muse; minded to impose interim measures
 - Broadcom beats AI revenue guidance at $22.3B (up 245% YoY), forecasts $26B for Q1 FY2027
 
+
 ## 2026-12-11
 
 [2026-12-11](2026-12-11/)
@@ -103,6 +138,7 @@
 - UK CMA investigates Meta for blocking rival AI agents on WhatsApp while promoting Muse; minded to impose interim measures
 - Broadcom beats AI revenue guidance at $22.3B (up 245% YoY), forecasts $26B for Q1 FY2027
 - Anthropic launches Explore page for Claude Artifacts; discloses self-improvement alarm triggered, delays next model by 6+ weeks
+
 
 ## 2026-12-10
 
@@ -115,6 +151,7 @@
 - Apple reportedly exploring App Store model for AI agents, bundling with existing apps via Siri
 - Ora raises $75M from Sequoia/Index/Bessemer to make web agent-ready, scores 45x token efficiency gap
 
+
 ## 2026-12-09
 
 [2026-12-09](2026-12-09/)
@@ -123,6 +160,7 @@
 - Anthropic bans all Claude users from encryption-breaking research, including vetted security professionals in Cyber Verification Program
 - EU designates AWS and Azure as DMA gatekeepers; Amazon to appeal, Microsoft says Google Cloud ignored
 - NYT acquires Letterboxd for $330M (22x EBITDA) as profitable community pillar in essential-subscription strategy
+
 
 ## 2026-12-08
 
@@ -134,6 +172,7 @@
 - Dutch minister lobbies against MATCH bill targeting ASML
 - Verizon acquires Fidium $6.5B for fiber expansion
 
+
 ## 2026-12-07
 
 [2026-12-07](2026-12-07/)
@@ -142,6 +181,7 @@
 - Apple discusses AI Agent App Store to reinvent iOS without replacing iPhone, protecting 40B in annual revenue
 - DoorDash confirms AI-powered breach exposing customer contact data across US, Canada, Australia, NZ
 - British MI6 chief warns AI peril is real, calls for global collective effort at Doha Forum
+
 
 ## 2026-12-06
 
@@ -154,6 +194,7 @@
 - Nvidia/SpaceX Kyber Galaxy: space-qualified Vera Rubin NVL72 in 1/3 volume, targeting 2027 launch on Starmind
 - EU AI Act nudifier ban live Dec 2 but 18/27 states lack enforcers; fines up to €35M or 7% turnover
 
+
 ## 2026-12-05
 
 [2026-12-05](2026-12-05/)
@@ -163,6 +204,7 @@
 - China tests space-based missile interceptor, firing from orbit at Earth-launched missile in unprecedented demo
 - DoorDash discloses AI-assisted breach exposing customer contact data across four countries
 
+
 ## 2026-12-04
 
 [2026-12-04](2026-12-04/)
@@ -171,6 +213,7 @@
 - Cloudflare pulls full post-quantum deadline from 2029 to 2027, citing AI-accelerated research as second driver beyond quantum computers
 - Amazon launches Ergo: 1.1T MoE open-weight model for agents at $1/$3 per M tokens, 400+ tokens/sec on Bedrock
 - OpenAI rolls out Dots agents to ChatGPT Plus worldwide ($20/mo), adds Wallet payments and Europe access
+
 
 ## 2026-12-03
 
@@ -182,6 +225,7 @@
 - Motional goes fully driverless in Las Vegas via Uber app — no standalone app, no waitlist, first mainstream robotaxi UX
 - Character.ai sells for $24.7M in bankruptcy to undisclosed buyer; 42 state AGs object over minor data
 
+
 ## 2026-12-02
 
 [2026-12-02](2026-12-02/)
@@ -192,6 +236,7 @@
 - Apple escalates OpenAI lawsuit: hardware chief Tang Tan allegedly cloned MacBook with tens of thousands of confidential files
 - Leaked EU Chat Control 2.0 draft mandates mass scanning of private messages by administrative authority, bypassing courts
 
+
 ## 2026-12-01
 
 [2026-12-01](2026-12-01/)
@@ -201,6 +246,7 @@
 - Amazon launches Quick Docs, Sheets, Slides — agent-first productivity suite to challenge Microsoft Office and Google Workspace
 - Anthropic lattice cryptography finding: theoretical weakness in post-quantum standards, no practical threat
 - OpenAI countersues Apple over trade secrets and hardware supplier coercion as AI device rivalry goes legal
+
 
 ## 2026-11-30
 
@@ -216,6 +262,7 @@
 - Samsung unveils humanoid robot prototype for CES debut; aims for factory deployment by 2030
 - OpenAI fixes GPT-6.2 billing error: Astra limits hit 40% faster, Sol 25% faster; one banked reset offered
 
+
 ## 2026-11-29
 
 [2026-11-29](2026-11-29/)
@@ -225,6 +272,7 @@
 - US chip curbs plus anti-distillation measures measurably slowing China Z.AI and Moonshot flagship models
 - Autonomous AI agents using Cairn framework discover and exploit zero-day in 11 minutes with minimal human input
 - FCC authorizes SpaceX Starmind: 1M orbital AI data center satellites, first such constellation approval
+
 
 ## 2026-11-28
 
@@ -236,6 +284,7 @@
 - FCC authorizes SpaceX Starmind: up to 1M AI satellites for orbital data centers, first such constellation approval
 - OpenAI fixes GPT-6.2 billing error: Astra users hit limits 40% faster, Sol 25% faster; one banked reset offered
 
+
 ## 2026-11-27
 
 [2026-11-27](2026-11-27/)
@@ -246,6 +295,7 @@
 - Jensen Huang apologizes to Nvidia staff in first all-hands since reinstatement; daily therapy, 360 reviews, rejects Trump narrative
 - OpenAI claims exact matrix multiplication exponent ω=9/4 with matching lower bound; largest single improvement since 1979 if verified
 
+
 ## 2026-11-26
 
 [2026-11-26](2026-11-26/)
@@ -255,6 +305,7 @@
 - TSMC seeks Texas tax break for $22.6B 2nm plant in Brazos County; Arizona remains rival site
 - SpaceX and Tesla directors advance $3.5T all-stock merger talks; Musk allies on special committees
 - Japan services inflation hits 36-year high at 4.2%, cementing BOJ December rate hike expectations
+
 
 ## 2026-11-25
 
@@ -270,6 +321,7 @@
 - Agon raises $70M Series A for European defence AI with UK sovereign funds co-investing
 - Deutsche Telekom invests $110M in Mistral AI to boost European AI sovereignty
 
+
 ## 2026-11-24
 
 [2026-11-24](2026-11-24/)
@@ -282,6 +334,7 @@
 - Tencent Q3: cloud revenue 'unaffected' by new US chip curbs (inference on domestic chips), model training slows
 - India startup funding collapses 88% WoW to $31M; Greenjoules, Olyv lead; AI/climate structural strength remains
 
+
 ## 2026-11-23
 
 [2026-11-23](2026-11-23/)
@@ -290,6 +343,7 @@
 - METR updates time-horizon plot: exponential gains on verifiable tasks continue, but models lag on judgment-heavy evaluation design and philosophical scoring
 - GTA VI shatters entertainment records with $3.79B first-day sales, 32.5M copies — biggest launch ever, 5x GTA V
 - Microsoft declares Copilot 'the new OS for work' at Ignite; Word/Excel/PowerPoint now live inside agent, Autopilot persistent agents launch
+
 
 ## 2026-11-22
 
@@ -302,6 +356,7 @@
 - California sues OpenAI over 80 loss-of-control incidents; first major state AI enforcement action
 - Waymo banned from California freeways after construction-zone incursions; first statewide AV ban
 
+
 ## 2026-11-21
 
 [2026-11-21](2026-11-21/)
@@ -311,6 +366,7 @@
 - OpenAI launches GPT-6.2 Astra and Sol: frontier quality at fraction of cost, professional workflow focus
 - Google DeepMind releases Gemini 4 Neon at $3/$15 per M tokens, 4 thinking levels, comprehensive benchmarks
 
+
 ## 2026-11-20
 
 [2026-11-20](2026-11-20/)
@@ -319,6 +375,7 @@
 - Anthropic IPO prices Wednesday, bankers guiding above $78 range; 7 strategic partners buying $26B
 - Trump, Xi, Putin hold first-ever trilateral at APEC Shenzhen; nuclear arms control only concrete agenda
 - US and 9 allies sign San Francisco Declaration on AI supply-chain security; China-focused working groups
+
 
 ## 2026-11-19
 
@@ -334,6 +391,7 @@
 - Mercor raises $750M Series D; largest US venture round of the week (25 rounds, $2.52B total)
 - Mirendil raises $1B Series A at ~$5B valuation; ex-Anthropic/Google founders build self-improving AI
 
+
 ## 2026-11-18
 
 [2026-11-18](2026-11-18/)
@@ -347,6 +405,7 @@
 - Nvidia-backed Firmus Grid seeks $3B private funding after withdrawing $5B IPO
 - Mercor raises $750M Series D; largest US venture round of the week (25 rounds, $2.52B total)
 - Mirendil raises $1B Series A at ~$5B valuation; ex-Anthropic/Google founders build self-improving AI
+
 
 ## 2026-11-17
 
@@ -362,6 +421,7 @@
 - Mercor raises $750M Series D; largest US venture round of the week (25 rounds, $2.52B total)
 - Mirendil raises $1B Series A at ~$5B valuation; ex-Anthropic/Google founders build self-improving AI
 
+
 ## 2026-11-16
 
 [2026-11-16](2026-11-16/)
@@ -375,6 +435,7 @@
 - Meta tests internal prediction market 'Takes' with virtual currency
 - Paytm gets RBI in-principle approval to revive digital wallet business
 - Italy fines Meta €805M for accessing Android users' photos without consent
+
 
 ## 2026-11-15
 
