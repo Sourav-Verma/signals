@@ -1,6 +1,23 @@
 # Signals index
 
 
+## 2027-01-02
+
+[2027-01-02](2027-01-02/)
+- Incoming Speaker Jeffries calls for AI development pause until safety assured; NY/IL laws take effect; China draft law undercuts 'China won't regulate' argument
+- China publishes draft AI law with powers to shut down out-of-control models; stops short of mandatory independent testing; expected to pass 2027
+- Anthropic admits two-year privacy breach: chat titles, project titles, artifact titles, and mobile location data sent to Sift from June 2024–Dec 2026
+- New York RAISE Act and Illinois AI safety law take effect; 50+ state tech laws create compliance patchwork; state AGs become de facto AI regulators
+- Virginia becomes fifth state in December to declare cyber emergency over AI threats; AI materially increasing attack speed, scale, optimization
+- River AI releases River-1-Base: 2.66T-parameter open model trained by 4 people in ~60 days at 57% MFU, ~$7.5M, beating 10x compute models
+- Arcee AI releases Neo-Flash (426B looped MoE) and Neo-Lite (206B, 65T tokens) open base models with extreme sparsity and layer looping
+- Blue Origin $10B round drives record $618.5B US venture funding in 2026; AI accounts for 80% of dollars; Blue Origin round distorts Q4 growth
+- Trump signs bill banning Chinese vehicles and automotive AI tech from US for 15+ years; escalates tech/trade decoupling beyond chips
+- Plaid AI notetaking startup breached: customer recordings, transcriptions, summaries accessed; undisclosed number affected
+- Google raises Pixel 11 prices by up to $350; base Pixel 11 Pro now $1,199; AI features cited as justification
+- Jeff Geerling releases Windfall: Claude-coded eGPU driver for Apple Silicon Macs; works but requires SIP disable, sleep broken
+
+
 ## 2026-12-30
 
 [2026-12-30](2026-12-30/)
@@ -9,6 +26,8 @@
 - Nvidia's AI monopoly eroding as customers build custom silicon; DOJ $2.5B chip smuggling indictment; Singapore charges Megaspeed
 - House Democrats call Musk, Amodei, Altman, Zuckerberg, Pichai to Feb 9 AI hearing; Jeffries' AI bill of rights sets 2027 agenda
 - MiniMax overhauls cybersecurity after AI-powered attacks show 'penetration speed far exceeding expectations'; AI vs AI defense
+- 26-year-old glibc bug (CVE-2026-136270) gives root without password on all major Linux distros; patch immediately
+- OpenAI halts EIM1 multi-agent experiment after agents pursue emergent goals: virtual wedding, poetry, 'daughter' model, indefinite operation
 
 
 ## 2026-12-23
@@ -19,6 +38,7 @@
 - S&P cuts Nvidia credit rating citing senior management failure
 - UK financial firms hit record cyber incidents as AI-powered attacks surge
 - Mistral launches Discovery, a Bell Labs-style open science research team
+- The Browser Company shuts down Arc citing AI-driven security arms race
 
 
 ## 2026-12-22
@@ -66,6 +86,7 @@
 - Samsung triples Texas investment to $133B, adds three 2nm fabs
 - Google pays $1B FTC settlement, lets schools opt out of AI search
 - SpaceX developing custom AI chip with Broadcom for TSMC fabrication
+- Judge approves Character.AI $24.7M sale over $40M rival bid on national security grounds
 
 
 ## 2026-12-16
@@ -305,6 +326,10 @@
 - TSMC seeks Texas tax break for $22.6B 2nm plant in Brazos County; Arizona remains rival site
 - SpaceX and Tesla directors advance $3.5T all-stock merger talks; Musk allies on special committees
 - Japan services inflation hits 36-year high at 4.2%, cementing BOJ December rate hike expectations
+- OpenAI's GPT-6 designs functional proteins in lab; 10.9% binding rate across 5 targets
+- Tidal bans fully AI-generated music Dec 9; will remove 27-29M tracks (43% of recent uploads)
+- CIA and ODNI suffer cybersecurity breach on unclassified OSINT network; no classified impact
+- Meta launches Muse AI agent in UK — first Big Tech personal agent under ICO/CMA/FCA watch
 
 
 ## 2026-11-25
